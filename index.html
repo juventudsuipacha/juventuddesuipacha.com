@@ -1,0 +1,2436 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Club Juventud de Suipacha | Sitio Oficial - El Tricolor</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Oswald para títulos deportivos y Plus Jakarta Sans para lectura -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            juven: {
+              navy: '#0A1E4A',
+              blue: '#12347A',
+              red: '#D61C29',
+              darkred: '#A8121D',
+              ice: '#F3F6FC',
+              gold: '#F59E0B'
+            }
+          },
+          fontFamily: {
+            display: ['Oswald', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #F3F6FC;
+      color: #0F172A;
+    }
+
+    h1, h2, h3, .font-sport {
+      font-family: 'Oswald', sans-serif;
+      letter-spacing: 0.02em;
+    }
+
+    /* Franja tricolor decorativa */
+    .tricolor-bar {
+      background: linear-gradient(90deg, #0A1E4A 0%, #0A1E4A 33.33%, #FFFFFF 33.33%, #FFFFFF 66.66%, #D61C29 66.66%, #D61C29 100%);
+    }
+
+    /* Fondo diagonal estilo camiseta */
+    .hero-tricolor-bg {
+      background: linear-gradient(135deg, rgba(10, 30, 74, 0.96) 0%, rgba(18, 52, 122, 0.92) 55%, rgba(214, 28, 41, 0.90) 100%);
+    }
+
+    /* Patrón sutil de bastones verticales */
+    .stripes-pattern {
+      background-image: repeating-linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0.04) 0px,
+        rgba(255, 255, 255, 0.04) 24px,
+        transparent 24px,
+        transparent 48px
+      );
+    }
+
+    /* Animación suave para notificaciones */
+    @keyframes slideUpFade {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-toast {
+      animation: slideUpFade 0.3s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-juven-red selection:text-white">
+
+  <!-- Barra superior tricolor institucional -->
+  <div class="h-1.5 w-full tricolor-bar"></div>
+
+  <!-- NAVEGACIÓN PRINCIPAL -->
+  <header class="sticky top-0 z-40 bg-juven-navy/95 backdrop-blur-md text-white shadow-lg border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Escudo y Nombre del Club -->
+        <a href="#inicio" class="flex items-center gap-3 group min-w-0">
+          <div class="w-12 h-12 sm:w-14 sm:h-14 flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
+            <img
+              src="Juven.png"
+              alt="Escudo Club Juventud de Suipacha"
+              class="w-full h-full object-contain drop-shadow-md"
+              onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+            />
+            <!-- Escudo Oficial Club Juventud de Suipacha (Respaldo vectorial exacto) -->
+            <svg viewBox="0 0 220 220" class="hidden w-full h-full drop-shadow-md" aria-label="Escudo Club Juventud de Suipacha">
+              <polygon points="80,24 83.8,34.8 95.2,35.2 86.2,42 89.4,53 80,46.4 70.6,53 73.8,42 64.8,35.2 76.2,34.8" fill="#FFCE00"/>
+              <polygon points="110,8 114.2,19.8 126.8,20.2 116.8,27.8 120.4,39.8 110,32.6 99.6,39.8 103.2,27.8 93.2,20.2 105.8,19.8" fill="#FFCE00"/>
+              <polygon points="140,24 143.8,34.8 155.2,35.2 146.2,42 149.4,53 140,46.4 130.6,53 133.8,42 124.8,35.2 136.2,34.8" fill="#FFCE00"/>
+              <path d="M43,80 Q63,70 79,54 Q94,65 110,67 Q126,65 141,54 Q157,70 177,80 L177,122 C177,162 142,188 110,208 C78,188 43,162 43,122 Z" fill="#F20000"/>
+              <path d="M51,85 Q67,76 80,63 Q95,73 110,75 Q125,73 140,63 Q153,76 169,85 L169,121 C169,156 138,180 110,198 C82,180 51,156 51,121 Z" fill="#FFFFFF"/>
+              <path d="M56,89 Q70,81 81,70 Q95,79 110,81 Q125,79 139,70 Q150,81 164,89 L164,120 C164,152 135,174 110,191 C85,174 56,152 56,120 Z" fill="#002B88"/>
+              <path d="M52,107 C36,102 28,113 33,131 C38,148 53,162 72,171 C64,160 58,149 56,138 C59,141 62,144 64,147 L62,126 Z" fill="#F20000"/>
+              <path d="M38,131 C42,145 52,156 64,163 C58,154 54,144 53,134 Z" fill="#002B88"/>
+              <path d="M168,107 C184,102 192,113 187,131 C182,148 167,162 148,171 C156,160 162,149 164,138 C161,141 158,144 156,147 L158,126 Z" fill="#F20000"/>
+              <path d="M182,131 C178,145 168,156 156,163 C162,154 166,144 167,134 Z" fill="#002B88"/>
+              <g font-family="Georgia, 'Times New Roman', serif" font-weight="900">
+                <text x="92" y="156" text-anchor="middle" font-size="76" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">J</text>
+                <text x="128" y="159" text-anchor="middle" font-size="66" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">S</text>
+                <text x="92" y="156" text-anchor="middle" font-size="76" fill="#F20000">J</text>
+                <text x="128" y="159" text-anchor="middle" font-size="66" fill="#F20000">S</text>
+              </g>
+            </svg>
+          </div>
+          <div class="truncate">
+            <span class="block font-sport text-lg sm:text-2xl font-bold tracking-wide leading-none text-white truncate">
+              JUVENTUD DE SUIPACHA
+            </span>
+            <span class="block text-[11px] sm:text-xs font-semibold uppercase tracking-widest text-red-400 mt-0.5">
+              El Tricolor • Liga Mercedina
+            </span>
+          </div>
+        </a>
+
+        <!-- Enlaces Desktop -->
+        <nav class="hidden md:flex items-center gap-6 text-sm font-semibold">
+          <a href="#inicio" class="text-white/90 hover:text-white transition">Inicio</a>
+          <a href="#historia" class="text-white/90 hover:text-white transition">El Club</a>
+          <a href="#socios" class="text-white/90 hover:text-white transition">Hacete Socio</a>
+          <a href="#tienda" class="text-white/90 hover:text-white transition">Tienda Oficial</a>
+        </nav>
+
+        <!-- Botones Acción Desktop & Mobile -->
+        <div class="flex items-center gap-2 sm:gap-3 flex-shrink-0">
+          <a href="#socios" class="hidden sm:inline-flex items-center gap-2 bg-juven-red hover:bg-juven-darkred text-white font-bold text-sm px-4 py-2.5 rounded-xl shadow-md transition transform hover:-translate-y-0.5">
+            <span>Asociate Hoy</span>
+          </a>
+
+          <!-- Menú Hamburguesa Móvil -->
+          <button type="button" onclick="toggleMobileMenu()" class="md:hidden p-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white" aria-label="Abrir menú">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menú Desplegable Móvil -->
+    <div id="mobile-menu" class="hidden md:hidden bg-juven-navy border-t border-white/10 px-4 pt-3 pb-5 space-y-2">
+      <a href="#inicio" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg hover:bg-white/10 font-semibold">Inicio</a>
+      <a href="#historia" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg hover:bg-white/10 font-semibold">El Club e Historia</a>
+      <a href="#socios" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg hover:bg-white/10 font-semibold text-red-300">Hacete Socio (Transferencia)</a>
+      <a href="#tienda" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg hover:bg-white/10 font-semibold">Indumentaria Oficial</a>
+    </div>
+  </header>
+
+  <!-- SECCIÓN HERO / PORTADA -->
+  <section id="inicio" class="relative overflow-hidden text-white">
+    <div class="absolute inset-0 z-0">
+      <img
+        src="cancha-juventud.jpg"
+        onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=1920&q=80';"
+        alt="Estadio y cancha Juventud de Suipacha"
+        class="w-full h-full object-cover object-center"
+      />
+      <div class="absolute inset-0 hero-tricolor-bg stripes-pattern"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Columna Texto -->
+        <div class="lg:col-span-7 space-y-6">
+          <div id="hero-badge-text" class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm border border-white/25 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold tracking-wide uppercase">
+            <span class="w-2.5 h-2.5 rounded-full bg-juven-red animate-pulse"></span>
+            Suipacha, Buenos Aires • Liga Mercedina de Fútbol
+          </div>
+
+          <h1 id="hero-title-text" class="text-4xl sm:text-6xl lg:text-7xl font-bold uppercase leading-[1.03] tracking-tight">
+            EL ORGULLO <span class="text-red-400">TRICOLOR</span> DE SUIPACHA
+          </h1>
+
+          <p id="hero-desc-text" class="text-base sm:text-lg text-blue-100 max-w-2xl leading-relaxed">
+            Bienvenido a la casa digital de <strong>Juventud de Suipacha</strong>. Conocé nuestra historia como <em>"El Lechero"</em>, sumate como socio abonando fácil por transferencia bancaria y conocé toda la indumentaria oficial disponible en secretaría.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4 pt-2">
+            <a href="#socios" class="inline-flex items-center justify-center gap-2.5 bg-juven-red hover:bg-juven-darkred text-white font-bold px-7 py-4 rounded-2xl shadow-xl transition transform hover:-translate-y-0.5 text-base">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z"/></svg>
+              Hacete Socio Ahora
+            </a>
+            <a href="#tienda" class="inline-flex items-center justify-center gap-2.5 bg-white text-juven-navy hover:bg-blue-50 font-bold px-7 py-4 rounded-2xl shadow-xl transition transform hover:-translate-y-0.5 text-base">
+              <svg class="w-5 h-5 text-juven-red" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z"/></svg>
+              Ver Indumentaria
+            </a>
+          </div>
+        </div>
+
+        <!-- Columna Escudo Destacado y Datos Rápidos -->
+        <div class="lg:col-span-5 flex flex-col items-center">
+          <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-6 sm:p-8 w-full max-w-md shadow-2xl text-center">
+            <div class="w-44 h-44 sm:w-48 sm:h-48 mx-auto mb-4">
+              <img
+                src="Juven.png"
+                alt="Escudo Oficial Juventud de Suipacha"
+                class="w-full h-full object-contain drop-shadow-2xl"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <svg viewBox="0 0 220 220" class="hidden w-full h-full drop-shadow-2xl" aria-label="Escudo Oficial Juventud de Suipacha">
+                <polygon points="80,24 83.8,34.8 95.2,35.2 86.2,42 89.4,53 80,46.4 70.6,53 73.8,42 64.8,35.2 76.2,34.8" fill="#FFCE00"/>
+                <polygon points="110,8 114.2,19.8 126.8,20.2 116.8,27.8 120.4,39.8 110,32.6 99.6,39.8 103.2,27.8 93.2,20.2 105.8,19.8" fill="#FFCE00"/>
+                <polygon points="140,24 143.8,34.8 155.2,35.2 146.2,42 149.4,53 140,46.4 130.6,53 133.8,42 124.8,35.2 136.2,34.8" fill="#FFCE00"/>
+                <path d="M43,80 Q63,70 79,54 Q94,65 110,67 Q126,65 141,54 Q157,70 177,80 L177,122 C177,162 142,188 110,208 C78,188 43,162 43,122 Z" fill="#F20000"/>
+                <path d="M51,85 Q67,76 80,63 Q95,73 110,75 Q125,73 140,63 Q153,76 169,85 L169,121 C169,156 138,180 110,198 C82,180 51,156 51,121 Z" fill="#FFFFFF"/>
+                <path d="M56,89 Q70,81 81,70 Q95,79 110,81 Q125,79 139,70 Q150,81 164,89 L164,120 C164,152 135,174 110,191 C85,174 56,152 56,120 Z" fill="#002B88"/>
+                <path d="M52,107 C36,102 28,113 33,131 C38,148 53,162 72,171 C64,160 58,149 56,138 C59,141 62,144 64,147 L62,126 Z" fill="#F20000"/>
+                <path d="M38,131 C42,145 52,156 64,163 C58,154 54,144 53,134 Z" fill="#002B88"/>
+                <path d="M168,107 C184,102 192,113 187,131 C182,148 167,162 148,171 C156,160 162,149 164,138 C161,141 158,144 156,147 L158,126 Z" fill="#F20000"/>
+                <path d="M182,131 C178,145 168,156 156,163 C162,154 166,144 167,134 Z" fill="#002B88"/>
+                <g font-family="Georgia, 'Times New Roman', serif" font-weight="900">
+                  <text x="92" y="156" text-anchor="middle" font-size="76" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">J</text>
+                  <text x="128" y="159" text-anchor="middle" font-size="66" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">S</text>
+                  <text x="92" y="156" text-anchor="middle" font-size="76" fill="#F20000">J</text>
+                  <text x="128" y="159" text-anchor="middle" font-size="66" fill="#F20000">S</text>
+                </g>
+              </svg>
+            </div>
+
+            <h2 class="text-2xl font-bold uppercase tracking-wide text-white">Club Juventud de Suipacha</h2>
+            <p class="text-xs uppercase tracking-widest text-amber-300 font-bold mt-1">3 Estrellas Oficiales • Liga Mercedina</p>
+
+            <div class="grid grid-cols-3 gap-2 mt-6 pt-5 border-t border-white/15 text-center">
+              <div>
+                <span class="block font-sport text-2xl font-bold text-white">2005</span>
+                <span class="text-[11px] text-blue-200 uppercase">Fundación</span>
+              </div>
+              <div class="border-x border-white/15">
+                <span class="block font-sport text-2xl font-bold text-amber-300">3★</span>
+                <span class="text-[11px] text-blue-200 uppercase">Títulos</span>
+              </div>
+              <div>
+                <span class="block font-sport text-2xl font-bold text-white">100%</span>
+                <span class="text-[11px] text-blue-200 uppercase">Suipachense</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN HISTORIA E IDENTIDAD DEL CLUB -->
+  <section id="historia" class="py-16 sm:py-24 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-juven-red bg-red-50 px-3.5 py-1.5 rounded-full mb-3">
+          Nuestra Identidad • Azul, Rojo y Blanco
+        </span>
+        <h2 class="text-3xl sm:text-5xl font-bold text-juven-navy uppercase">
+          Pasión que late en toda Suipacha
+        </h2>
+        <p class="text-slate-600 mt-3 text-base sm:text-lg">
+          Representando con orgullo a la Capital Provincial de la Leche en la Liga Mercedina de Fútbol y en competencias regionales.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Foto del Equipo / Partido -->
+        <div class="lg:col-span-6">
+          <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-juven-navy group">
+            <img
+              src="plantel-juventud.jpg"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1200&q=80';"
+              alt="Plantel Juventud de Suipacha en cancha"
+              class="w-full h-80 sm:h-[420px] object-cover group-hover:scale-105 transition duration-500"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-juven-navy/90 via-juven-navy/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
+              <div class="flex items-center gap-2 mb-1.5">
+                <span class="px-2.5 py-0.5 bg-juven-red text-xs font-bold uppercase rounded">Primera División</span>
+                <span class="px-2.5 py-0.5 bg-white/20 text-xs font-semibold rounded">El Lechero</span>
+              </div>
+              <p class="font-sport text-xl sm:text-2xl uppercase font-bold">
+                Protagonistas históricos de la Liga Mercedina de Fútbol
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hitos Históricos -->
+        <div class="lg:col-span-6 space-y-5">
+          <div class="p-6 rounded-2xl bg-juven-ice border-l-4 border-juven-navy shadow-sm">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <h3 class="text-xl font-bold text-juven-navy uppercase">El Nacimiento de "El Lechero"</h3>
+              <span class="text-xs font-extrabold bg-juven-navy text-white px-2.5 py-1 rounded-lg flex-shrink-0">10 SEP 2005</span>
+            </div>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Fundado el 10 de septiembre de 2005 en la ciudad de Suipacha, el club adoptó los colores <strong>azul, rojo y blanco</strong> y se ganó rápidamente el apodo de <em>"El Lechero"</em> en honor a la identidad productiva de nuestra ciudad, convirtiéndose en punto de encuentro para familias y deportistas locales.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-juven-ice border-l-4 border-juven-red shadow-sm">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <h3 class="text-xl font-bold text-juven-navy uppercase">La Primera Estrella: Gloria en 2013</h3>
+              <span class="text-xs font-extrabold bg-juven-red text-white px-2.5 py-1 rounded-lg flex-shrink-0">CAMPEÓN 2013</span>
+            </div>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              En noviembre de 2013, Juventud hizo realidad el gran sueño de toda la ciudad al consagrarse <strong>Campeón de Primera División de la Liga Mercedina</strong> tras una final inolvidable en tiempo suplementario frente a Club Mercedes, quedando grabado en la memoria del fútbol regional.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-juven-ice border-l-4 border-amber-500 shadow-sm">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <h3 class="text-xl font-bold text-juven-navy uppercase">Bicampeones y Torneo Regional</h3>
+              <span class="text-xs font-extrabold bg-amber-500 text-juven-navy px-2.5 py-1 rounded-lg flex-shrink-0">CAMPEÓN 2023</span>
+            </div>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              En diciembre de 2023, El Tricolor volvió a levantar la copa del Torneo Clausura "Rubén Burgos" de la Liga Mercedina, obteniendo la clasificación al <strong>Torneo Regional Federal Amateur</strong> y consolidando sus divisiones inferiores, reserva y fútbol femenino.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN HACETE SOCIO (TRANSFERENCIA BANCARIA + CONSULTA DE CARNET) -->
+  <section id="socios" class="py-16 sm:py-24 bg-juven-ice relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Encabezado Sección -->
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-white bg-juven-navy px-3.5 py-1.5 rounded-full mb-3">
+          Campaña de Socios 2026
+        </span>
+        <h2 class="text-3xl sm:text-5xl font-bold text-juven-navy uppercase">
+          Hacete Socio de Juventud
+        </h2>
+        <p class="text-slate-600 mt-3 text-base sm:text-lg">
+          Elegí tu categoría, realizá la transferencia bancaria y registrá tu comprobante. Una vez que la administración corrobore el pago, ¡tu carnet quedará activo al instante!
+        </p>
+      </div>
+
+      <!-- Tarjetas de Categorías de Socio -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+        <!-- Plan Cadete -->
+        <div onclick="selectPlanByKey('cadete')" id="plan-card-cadete" class="plan-card cursor-pointer bg-white rounded-3xl p-6 border-2 border-slate-200 hover:border-juven-blue transition shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-bold uppercase tracking-wider text-juven-blue bg-blue-50 px-3 py-1 rounded-full">Menores de 18</span>
+              <span class="text-xs font-semibold text-slate-400">Cuota Mensual</span>
+            </div>
+            <h3 class="text-2xl font-bold text-juven-navy uppercase">Socio Cadete / Infantil</h3>
+            <div class="my-4">
+              <span id="price-display-cadete" class="font-sport text-4xl font-bold text-juven-navy">$4.000</span>
+              <span class="text-slate-500 text-sm">/ mes</span>
+            </div>
+            <ul class="space-y-2.5 text-sm text-slate-600 mb-6">
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">✓</span> Entrada libre a partidos de local</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">✓</span> Carnet digital Tricolor</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">✓</span> 10% OFF en Secretaría</li>
+            </ul>
+          </div>
+          <button type="button" class="w-full py-3 rounded-xl font-bold text-sm bg-slate-100 text-juven-navy hover:bg-juven-navy hover:text-white transition">
+            Seleccionar Plan
+          </button>
+        </div>
+
+        <!-- Plan Activo (Destacado) -->
+        <div onclick="selectPlanByKey('activo')" id="plan-card-activo" class="plan-card cursor-pointer bg-juven-navy text-white rounded-3xl p-6 border-4 border-juven-red shadow-xl transform md:-translate-y-2 flex flex-col justify-between relative">
+          <div class="absolute -top-3.5 right-6 bg-juven-red text-white text-[11px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full shadow">
+            Más Elegido
+          </div>
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-bold uppercase tracking-wider text-amber-300 bg-white/10 px-3 py-1 rounded-full">Mayores de 18</span>
+              <span class="text-xs font-semibold text-blue-200">Cuota Mensual</span>
+            </div>
+            <h3 class="text-2xl font-bold text-white uppercase">Socio Activo</h3>
+            <div class="my-4">
+              <span id="price-display-activo" class="font-sport text-4xl font-bold text-white">$6.500</span>
+              <span class="text-blue-200 text-sm">/ mes</span>
+            </div>
+            <ul class="space-y-2.5 text-sm text-blue-100 mb-6">
+              <li class="flex items-center gap-2"><span class="text-amber-400 font-bold">✓</span> Acceso a todos los partidos de local</li>
+              <li class="flex items-center gap-2"><span class="text-amber-400 font-bold">✓</span> Carnet oficial con N° de Socio</li>
+              <li class="flex items-center gap-2"><span class="text-amber-400 font-bold">✓</span> 15% OFF en indumentaria en Secretaría</li>
+              <li class="flex items-center gap-2"><span class="text-amber-400 font-bold">✓</span> Derecho a voz y voto en asambleas</li>
+            </ul>
+          </div>
+          <button type="button" class="w-full py-3 rounded-xl font-bold text-sm bg-juven-red hover:bg-juven-darkred text-white shadow transition">
+            Plan Seleccionado ✓
+          </button>
+        </div>
+
+        <!-- Plan Grupo Familiar -->
+        <div onclick="selectPlanByKey('familiar')" id="plan-card-familiar" class="plan-card cursor-pointer bg-white rounded-3xl p-6 border-2 border-slate-200 hover:border-juven-blue transition shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-bold uppercase tracking-wider text-juven-red bg-red-50 px-3 py-1 rounded-full">Hasta 4 Integrantes</span>
+              <span class="text-xs font-semibold text-slate-400">Cuota Mensual</span>
+            </div>
+            <h3 class="text-2xl font-bold text-juven-navy uppercase">Grupo Familiar</h3>
+            <div class="my-4">
+              <span id="price-display-familiar" class="font-sport text-4xl font-bold text-juven-navy">$14.000</span>
+              <span class="text-slate-500 text-sm">/ mes</span>
+            </div>
+            <ul class="space-y-2.5 text-sm text-slate-600 mb-6">
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">✓</span> Titular + cónyuge e hijos menores</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">✓</span> Acceso familiar a cancha e instalaciones</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">✓</span> 20% OFF en Secretaría</li>
+            </ul>
+          </div>
+          <button type="button" class="w-full py-3 rounded-xl font-bold text-sm bg-slate-100 text-juven-navy hover:bg-juven-navy hover:text-white transition">
+            Seleccionar Plan
+          </button>
+        </div>
+      </div>
+
+      <!-- Grid Principal: Datos de Transferencia + Formulario de Alta -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Columna Izquierda: Datos Bancarios & Consulta de Estado -->
+        <div class="lg:col-span-5 space-y-6 min-w-0">
+          <!-- Caja Datos Bancarios para Transferencia -->
+          <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-lg border border-slate-200">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-11 h-11 rounded-2xl bg-juven-navy text-white flex items-center justify-center font-bold text-lg flex-shrink-0">
+                1
+              </div>
+              <div>
+                <h3 class="text-2xl font-bold text-juven-navy uppercase">Datos para Transferencia</h3>
+                <p class="text-xs text-slate-500">Transferí el valor de tu cuota a la cuenta oficial</p>
+              </div>
+            </div>
+
+            <div class="bg-juven-ice rounded-2xl p-4 space-y-3.5 border border-blue-100">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500 block">Titular de la Cuenta</span>
+                <span id="bank-holder-display" class="font-bold text-juven-navy text-sm">Club Juventud de Suipacha</span>
+              </div>
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500 block">Entidad Bancaria</span>
+                <span id="bank-name-display" class="font-semibold text-slate-800 text-sm">Banco de la Provincia de Buenos Aires</span>
+              </div>
+
+              <!-- Alias con botón copiar -->
+              <div class="pt-2 border-t border-slate-200/80 flex items-center justify-between gap-2">
+                <div class="min-w-0">
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500 block">Alias</span>
+                  <span id="bank-alias" class="font-mono font-extrabold text-juven-red text-sm sm:text-base block truncate">JUVENTUD.SUIPACHA.OK</span>
+                </div>
+                <button type="button" onclick="copyText(appState.siteConfig.bankAlias, 'Alias copiado al portapapeles')" class="px-3 py-2 rounded-xl bg-juven-navy hover:bg-juven-blue text-white text-xs font-bold transition flex items-center gap-1.5 flex-shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+                  Copiar
+                </button>
+              </div>
+
+              <!-- CBU con botón copiar -->
+              <div class="pt-2 border-t border-slate-200/80 flex items-center justify-between gap-2">
+                <div class="min-w-0">
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500 block">CBU</span>
+                  <span id="bank-cbu" class="font-mono font-bold text-slate-800 text-xs sm:text-sm block truncate">0140347101674805123498</span>
+                </div>
+                <button type="button" onclick="copyText(appState.siteConfig.bankCbu, 'CBU copiado al portapapeles')" class="px-3 py-2 rounded-xl bg-slate-200 hover:bg-slate-300 text-juven-navy text-xs font-bold transition flex items-center gap-1.5 flex-shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+                  Copiar
+                </button>
+              </div>
+            </div>
+
+            <p class="text-xs text-slate-500 mt-4 leading-relaxed">
+              * Guardá el <strong>N° de operación o comprobante</strong> de tu homebanking / billetera virtual (Mercado Pago, Cuenta DNI, Banco Provincia) para cargarlo en el formulario.
+            </p>
+          </div>
+
+          <!-- Buscador de Estado de Socio / Carnet Digital -->
+          <div class="bg-juven-navy text-white rounded-3xl p-6 sm:p-8 shadow-lg">
+            <h3 class="text-xl font-bold uppercase flex items-center gap-2">
+              <svg class="w-5 h-5 text-amber-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V8a2 2 0 00-2-2h-5m-4 0V5a2 2 0 114 0v1m-4 0a2 2 0 104 0m-5 8a2 2 0 100-4 2 2 0 000 4zm0 0c1.306 0 2.417.835 2.83 2M9 14a3.001 3.001 0 00-2.83 2M15 11h3m-3 4h2"/></svg>
+              Consultá tu Estado o Carnet
+            </h3>
+            <p class="text-xs text-blue-200 mt-1 mb-4">
+              Ingresá tu DNI para verificar si tu alta ya fue aprobada por el administrador (ej. probá con <span class="font-mono text-white underline cursor-pointer" onclick="quickCheckDni('34567890')">34567890</span>).
+            </p>
+            <form onsubmit="checkMemberStatus(event)" class="flex gap-2">
+              <input
+                type="text"
+                id="lookup-dni"
+                placeholder="Ej: 34567890"
+                class="w-full min-w-0 px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder-blue-200/60 text-sm focus:outline-none focus:border-amber-400"
+                required
+              />
+              <button type="submit" class="px-5 py-3 rounded-xl bg-juven-red hover:bg-juven-darkred font-bold text-sm text-white transition flex-shrink-0">
+                Buscar
+              </button>
+            </form>
+
+            <!-- Resultado de Consulta -->
+            <div id="lookup-result" class="mt-4 hidden"></div>
+          </div>
+        </div>
+
+        <!-- Columna Derecha: Formulario de Solicitud de Alta -->
+        <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 shadow-lg border border-slate-200 min-w-0">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-11 h-11 rounded-2xl bg-juven-red text-white flex items-center justify-center font-bold text-lg flex-shrink-0">
+              2
+            </div>
+            <div>
+              <h3 class="text-2xl font-bold text-juven-navy uppercase">Informar Pago y Solicitar Alta</h3>
+              <p class="text-xs text-slate-500">Completá tus datos personales y la referencia de tu transferencia</p>
+            </div>
+          </div>
+
+          <form id="member-registration-form" onsubmit="handleMemberRegistration(event)" class="space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="reg-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Nombre y Apellido *</label>
+                <input type="text" id="reg-name" required placeholder="Ej: Lucas Fernández" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-juven-navy focus:border-juven-navy" />
+              </div>
+              <div>
+                <label for="reg-dni" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">DNI (sin puntos) *</label>
+                <input type="text" id="reg-dni" required pattern="[0-9]{7,8}" placeholder="Ej: 38456123" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-juven-navy focus:border-juven-navy" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="reg-phone" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Teléfono / WhatsApp *</label>
+                <input type="tel" id="reg-phone" required placeholder="Ej: 2324 551234" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-juven-navy focus:border-juven-navy" />
+              </div>
+              <div>
+                <label for="reg-email" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Correo Electrónico *</label>
+                <input type="email" id="reg-email" required placeholder="Ej: lucas@email.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-juven-navy focus:border-juven-navy" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="reg-plan" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Categoría de Socio *</label>
+                <select id="reg-plan" onchange="syncPlanFromSelect()" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm font-semibold text-juven-navy bg-slate-50 focus:outline-none focus:ring-2 focus:ring-juven-navy">
+                  <option value="Socio Activo|6500" selected>Socio Activo ($6.500 / mes)</option>
+                  <option value="Cadete / Infantil|4000">Cadete / Infantil ($4.000 / mes)</option>
+                  <option value="Grupo Familiar|14000">Grupo Familiar ($14.000 / mes)</option>
+                </select>
+              </div>
+              <div>
+                <label for="reg-transfer-ref" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">N° Comprobante Transferencia *</label>
+                <input type="text" id="reg-transfer-ref" required placeholder="Ej: TRF-9948210" class="w-full px-4 py-3 rounded-xl border border-slate-300 font-mono text-sm focus:outline-none focus:ring-2 focus:ring-juven-red focus:border-juven-red" />
+              </div>
+            </div>
+
+            <div>
+              <label for="reg-sender" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Titular de la Cuenta desde donde transferiste *</label>
+              <input type="text" id="reg-sender" required placeholder="Ej: Lucas Fernández (Cuenta DNI / Mercado Pago)" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-juven-navy focus:border-juven-navy" />
+            </div>
+
+            <div class="bg-amber-50 border border-amber-200 rounded-2xl p-4 flex items-start gap-3">
+              <svg class="w-5 h-5 text-amber-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <p class="text-xs text-amber-900 leading-relaxed">
+                Tu solicitud ingresará con estado <strong>Pendiente de Verificación</strong>. Una vez que el administrador de Juventud de Suipacha corrobore la acreditación bancaria, te dará de alta y habilitará tu Carnet Digital.
+              </p>
+            </div>
+
+            <button type="submit" class="w-full py-4 rounded-2xl bg-juven-red hover:bg-juven-darkred text-white font-bold text-base shadow-lg transition transform hover:-translate-y-0.5">
+              Enviar Solicitud y Comprobante
+            </button>
+          </form>
+
+          <!-- Comprobante de solicitud enviada -->
+          <div id="registration-receipt" class="hidden mt-6 p-5 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN CATÁLOGO DE INDUMENTARIA OFICIAL "EL LECHERO" (VENTA EN SECRETARÍA) -->
+  <section id="tienda" class="py-16 sm:py-24 bg-white border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-6">
+        <div>
+          <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-juven-red bg-red-50 px-3.5 py-1.5 rounded-full mb-3">
+            Catálogo Oficial 2026
+          </span>
+          <h2 class="text-3xl sm:text-5xl font-bold text-juven-navy uppercase">
+            Indumentaria Oficial Tricolor
+          </h2>
+          <p class="text-slate-600 mt-2 text-base">
+            Conocé todas las prendas disponibles del club. <strong>Venta directa y retiro exclusivamente en Secretaría.</strong>
+          </p>
+        </div>
+
+        <!-- Filtros por Categoría -->
+        <div class="flex flex-wrap gap-2" id="store-filters">
+          <button type="button" onclick="filterStore('todos')" data-filter="todos" class="store-filter-btn active px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider bg-juven-navy text-white transition">
+            Todos
+          </button>
+          <button type="button" onclick="filterStore('camisetas')" data-filter="camisetas" class="store-filter-btn px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+            Camisetas
+          </button>
+          <button type="button" onclick="filterStore('shorts')" data-filter="shorts" class="store-filter-btn px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+            Shorts y Conjuntos
+          </button>
+          <button type="button" onclick="filterStore('abrigo')" data-filter="abrigo" class="store-filter-btn px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+            Abrigo y Accesorios
+          </button>
+        </div>
+      </div>
+
+      <!-- Banner informativo Secretaría -->
+      <div class="mb-10 p-4 sm:p-5 rounded-2xl bg-juven-ice border border-blue-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-juven-navy text-white flex items-center justify-center flex-shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+          </div>
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-juven-red block">Punto de Venta Oficial</span>
+            <p id="secretaria-info-display" class="text-sm font-semibold text-juven-navy">
+              Secretaría del Club Juventud de Suipacha • Lunes a Viernes de 17:30 a 20:30 hs.
+            </p>
+          </div>
+        </div>
+        <span class="text-xs font-bold text-slate-500 bg-white px-3 py-1.5 rounded-xl border border-slate-200 self-start sm:self-center flex-shrink-0">
+          Catálogo Informativo
+        </span>
+      </div>
+
+      <!-- Grilla de Productos -->
+      <div id="store-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Renderizado dinámicamente por JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER INSTITUCIONAL -->
+  <footer class="bg-juven-navy text-white border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+        <div class="flex items-center gap-3">
+          <div class="w-14 h-14 flex-shrink-0">
+            <img
+              src="Juven.png"
+              alt="Escudo Club Juventud de Suipacha"
+              class="w-full h-full object-contain"
+              onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+            />
+            <svg viewBox="0 0 220 220" class="hidden w-full h-full" aria-label="Escudo Club Juventud de Suipacha">
+              <polygon points="80,24 83.8,34.8 95.2,35.2 86.2,42 89.4,53 80,46.4 70.6,53 73.8,42 64.8,35.2 76.2,34.8" fill="#FFCE00"/>
+              <polygon points="110,8 114.2,19.8 126.8,20.2 116.8,27.8 120.4,39.8 110,32.6 99.6,39.8 103.2,27.8 93.2,20.2 105.8,19.8" fill="#FFCE00"/>
+              <polygon points="140,24 143.8,34.8 155.2,35.2 146.2,42 149.4,53 140,46.4 130.6,53 133.8,42 124.8,35.2 136.2,34.8" fill="#FFCE00"/>
+              <path d="M43,80 Q63,70 79,54 Q94,65 110,67 Q126,65 141,54 Q157,70 177,80 L177,122 C177,162 142,188 110,208 C78,188 43,162 43,122 Z" fill="#F20000"/>
+              <path d="M51,85 Q67,76 80,63 Q95,73 110,75 Q125,73 140,63 Q153,76 169,85 L169,121 C169,156 138,180 110,198 C82,180 51,156 51,121 Z" fill="#FFFFFF"/>
+              <path d="M56,89 Q70,81 81,70 Q95,79 110,81 Q125,79 139,70 Q150,81 164,89 L164,120 C164,152 135,174 110,191 C85,174 56,152 56,120 Z" fill="#002B88"/>
+              <path d="M52,107 C36,102 28,113 33,131 C38,148 53,162 72,171 C64,160 58,149 56,138 C59,141 62,144 64,147 L62,126 Z" fill="#F20000"/>
+              <path d="M38,131 C42,145 52,156 64,163 C58,154 54,144 53,134 Z" fill="#002B88"/>
+              <path d="M168,107 C184,102 192,113 187,131 C182,148 167,162 148,171 C156,160 162,149 164,138 C161,141 158,144 156,147 L158,126 Z" fill="#F20000"/>
+              <path d="M182,131 C178,145 168,156 156,163 C162,154 166,144 167,134 Z" fill="#002B88"/>
+              <g font-family="Georgia, 'Times New Roman', serif" font-weight="900">
+                <text x="92" y="156" text-anchor="middle" font-size="76" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">J</text>
+                <text x="128" y="159" text-anchor="middle" font-size="66" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">S</text>
+                <text x="92" y="156" text-anchor="middle" font-size="76" fill="#F20000">J</text>
+                <text x="128" y="159" text-anchor="middle" font-size="66" fill="#F20000">S</text>
+              </g>
+            </svg>
+          </div>
+          <div>
+            <span class="font-sport text-xl font-bold uppercase block">Juventud de Suipacha</span>
+            <span class="text-xs text-blue-200">Suipacha, Provincia de Buenos Aires • Argentina</span>
+          </div>
+        </div>
+
+        <div class="text-center text-xs text-blue-200 space-y-1">
+          <p class="font-semibold text-white">Club Afiliado a la Liga Mercedina de Fútbol</p>
+          <p>Colores Oficiales: Azul, Rojo y Blanco</p>
+        </div>
+
+        <div class="flex md:justify-end gap-4 text-xs font-bold">
+          <a href="#inicio" class="hover:text-red-400 transition">Inicio</a>
+          <a href="#historia" class="hover:text-red-400 transition">Historia</a>
+          <a href="#socios" class="hover:text-red-400 transition">Socios</a>
+          <a href="#tienda" class="hover:text-red-400 transition">Tienda</a>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-blue-300/70">
+        <div class="flex flex-wrap items-center gap-3">
+          <span>© 2026 Club Juventud de Suipacha ("El Lechero"). Todos los derechos reservados.</span>
+          <span id="cloud-sync-badge" class="inline-flex items-center gap-1.5 text-[11px] text-blue-200/70">
+            <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+            Conectando base de datos...
+          </span>
+        </div>
+        <!-- Acceso discreto al panel de administración debajo de toda la página -->
+        <button
+          type="button"
+          onclick="toggleAdminPanel()"
+          class="text-[11px] text-blue-300/25 hover:text-blue-200/70 transition focus:outline-none select-none"
+          title="Acceso interno"
+        >
+          • Gestión interna
+        </button>
+      </div>
+    </div>
+    <div class="h-1.5 w-full tricolor-bar"></div>
+  </footer>
+
+  <!-- SECCIÓN PANEL DE ADMINISTRACIÓN (OCULTA Y DISCRETA AL FINAL DE TODA LA PÁGINA) -->
+  <section id="panel-admin" class="hidden py-12 bg-slate-950 text-white border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between max-w-4xl mx-auto mb-6">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-widest text-slate-400">Gestión Interna del Club</span>
+          <h2 class="text-xl sm:text-2xl font-bold uppercase tracking-wide text-white">
+            Panel Administrador • Juventud de Suipacha
+          </h2>
+        </div>
+        <button
+          type="button"
+          onclick="toggleAdminPanel(false)"
+          class="text-xs text-slate-400 hover:text-white px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 transition"
+        >
+          Ocultar ✕
+        </button>
+      </div>
+
+      <!-- VISTA 1: FORMULARIO DE LOGIN DEL ADMINISTRADOR -->
+      <div id="admin-login-box" class="max-w-md mx-auto bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl">
+        <form onsubmit="handleAdminLogin(event)" class="space-y-4">
+          <div>
+            <label for="admin-user" class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-1.5">Usuario Administrador</label>
+            <input
+              type="text"
+              id="admin-user"
+              required
+              autocomplete="username"
+              placeholder="Usuario"
+              class="w-full px-4 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-juven-red"
+            />
+          </div>
+
+          <div>
+            <label for="admin-pass" class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-1.5">Contraseña</label>
+            <div class="relative">
+              <input
+                type="password"
+                id="admin-pass"
+                required
+                autocomplete="current-password"
+                placeholder="••••••••••••"
+                class="w-full px-4 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-juven-red pr-11"
+              />
+              <button type="button" onclick="togglePasswordVisibility()" class="absolute inset-y-0 right-3 flex items-center text-slate-400 hover:text-white" aria-label="Mostrar contraseña">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div id="admin-login-error" class="hidden text-xs font-semibold text-red-400 bg-red-950/60 border border-red-800 rounded-xl p-3">
+            Usuario o contraseña incorrectos. Verificá los datos e intentá nuevamente.
+          </div>
+
+          <button type="submit" class="w-full py-3 rounded-xl bg-juven-red hover:bg-juven-darkred text-white font-bold text-xs uppercase tracking-wider shadow transition">
+            Ingresar al Panel
+          </button>
+        </form>
+      </div>
+
+      <!-- VISTA 2: DASHBOARD DEL ADMINISTRADOR (OCULTO HASTA INICIAR SESIÓN) -->
+      <div id="admin-dashboard" class="hidden space-y-8">
+        <!-- Barra superior del Admin -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-slate-900 border border-slate-800 rounded-2xl p-4 sm:p-5">
+          <div class="flex items-center gap-3">
+            <span class="w-3 h-3 rounded-full bg-emerald-400 animate-pulse flex-shrink-0"></span>
+            <div>
+              <span class="font-bold text-white text-sm">Sesión Activa: Administrador Juventud de Suipacha</span>
+              <span class="block text-xs text-slate-400">Gestión integral de socios, catálogo de tienda y contenidos del sitio</span>
+            </div>
+          </div>
+          <button type="button" onclick="handleAdminLogout()" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-red-600 text-white text-xs font-bold uppercase tracking-wider transition self-start sm:self-auto">
+            Cerrar Sesión
+          </button>
+        </div>
+
+        <!-- Tarjetas de Resumen KPI -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5">
+            <span class="text-xs font-bold uppercase text-amber-400">Pendientes de Revisión</span>
+            <p id="kpi-pending" class="font-sport text-4xl font-bold text-white mt-1">0</p>
+            <span class="text-xs text-slate-400">Transferencias por corroborar</span>
+          </div>
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5">
+            <span class="text-xs font-bold uppercase text-emerald-400">Socios Activos</span>
+            <p id="kpi-active" class="font-sport text-4xl font-bold text-white mt-1">0</p>
+            <span class="text-xs text-slate-400">Carnets habilitados</span>
+          </div>
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5">
+            <span class="text-xs font-bold uppercase text-blue-400">Recaudación Aprobada</span>
+            <p id="kpi-revenue" class="font-sport text-4xl font-bold text-white mt-1">$0</p>
+            <span class="text-xs text-slate-400">Cuotas mensuales verificadas</span>
+          </div>
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5">
+            <span class="text-xs font-bold uppercase text-red-400">Productos en Catálogo</span>
+            <p id="kpi-products" class="font-sport text-4xl font-bold text-white mt-1">0</p>
+            <span class="text-xs text-slate-400">Prendas publicadas en tienda</span>
+          </div>
+        </div>
+
+        <!-- Selector Principal de Módulo en el Panel Admin -->
+        <div class="flex flex-wrap gap-2 border-b border-slate-800 pb-4">
+          <button
+            type="button"
+            onclick="switchAdminSection('socios')"
+            id="admin-main-tab-socios"
+            class="px-5 py-2.5 rounded-xl text-xs font-extrabold uppercase tracking-wider bg-juven-red text-white shadow transition"
+          >
+            1. Padrón de Socios y Pagos
+          </button>
+          <button
+            type="button"
+            onclick="switchAdminSection('tienda')"
+            id="admin-main-tab-tienda"
+            class="px-5 py-2.5 rounded-xl text-xs font-extrabold uppercase tracking-wider bg-slate-800 text-slate-300 hover:bg-slate-700 transition"
+          >
+            2. Tienda (Productos y Fotos)
+          </button>
+          <button
+            type="button"
+            onclick="switchAdminSection('contenido')"
+            id="admin-main-tab-contenido"
+            class="px-5 py-2.5 rounded-xl text-xs font-extrabold uppercase tracking-wider bg-slate-800 text-slate-300 hover:bg-slate-700 transition"
+          >
+            3. Textos, Cuotas y Banco
+          </button>
+        </div>
+
+        <!-- MÓDULO ADMIN 1: PADRÓN DE SOCIOS -->
+        <div id="admin-section-socios" class="bg-slate-900 border border-slate-800 rounded-3xl p-5 sm:p-6">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+            <div class="flex flex-wrap gap-2">
+              <button type="button" onclick="setAdminFilter('all')" id="admin-tab-all" class="admin-tab px-4 py-2 rounded-xl text-xs font-bold uppercase bg-juven-red text-white">
+                Todos los Registros
+              </button>
+              <button type="button" onclick="setAdminFilter('pending')" id="admin-tab-pending" class="admin-tab px-4 py-2 rounded-xl text-xs font-bold uppercase bg-slate-800 text-slate-300 hover:bg-slate-700">
+                Pendientes de Pago
+              </button>
+              <button type="button" onclick="setAdminFilter('active')" id="admin-tab-active" class="admin-tab px-4 py-2 rounded-xl text-xs font-bold uppercase bg-slate-800 text-slate-300 hover:bg-slate-700">
+                Socios Dados de Alta
+              </button>
+            </div>
+
+            <div class="w-full md:w-72">
+              <input
+                type="text"
+                id="admin-search"
+                oninput="renderAdminTable()"
+                placeholder="Buscar por nombre, DNI o comprobante..."
+                class="w-full px-4 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-xs focus:outline-none focus:border-juven-red"
+              />
+            </div>
+          </div>
+
+          <!-- Tabla Responsiva de Socios y Transferencias -->
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-slate-800 text-[11px] font-extrabold uppercase tracking-wider text-slate-400">
+                  <th class="py-3 px-3">Socio / Solicitante</th>
+                  <th class="py-3 px-3">DNI</th>
+                  <th class="py-3 px-3">Categoría y Monto</th>
+                  <th class="py-3 px-3">Comprobante / Origen</th>
+                  <th class="py-3 px-3">Estado</th>
+                  <th class="py-3 px-3 text-right">Acciones de Alta</th>
+                </tr>
+              </thead>
+              <tbody id="admin-members-tbody" class="divide-y divide-slate-800 text-sm">
+                <!-- Filas generadas dinámicamente -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- MÓDULO ADMIN 2: GESTIÓN DE TIENDA (AGREGAR / EDITAR PRODUCTOS Y FOTOS) -->
+        <div id="admin-section-tienda" class="hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            <!-- Formulario Agregar / Editar Producto -->
+            <div class="lg:col-span-5 bg-slate-900 border border-slate-800 rounded-3xl p-6 space-y-4">
+              <div class="flex items-center justify-between">
+                <h3 id="product-form-title" class="text-lg font-bold uppercase text-white">Agregar Nuevo Producto</h3>
+                <button
+                  type="button"
+                  id="cancel-edit-product-btn"
+                  onclick="resetProductForm()"
+                  class="hidden text-xs font-bold text-amber-400 hover:underline"
+                >
+                  Cancelar edición
+                </button>
+              </div>
+
+              <form id="admin-product-form" onsubmit="handleSaveProduct(event)" class="space-y-3.5">
+                <input type="hidden" id="edit-product-id" value="" />
+
+                <div>
+                  <label for="prod-name" class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Nombre del Producto *</label>
+                  <input
+                    type="text"
+                    id="prod-name"
+                    required
+                    placeholder="Ej: Camiseta Titular Tricolor 2026"
+                    class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-juven-red"
+                  />
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                  <div>
+                    <label for="prod-price" class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Precio ($) *</label>
+                    <input
+                      type="number"
+                      id="prod-price"
+                      required
+                      min="0"
+                      step="100"
+                      placeholder="42000"
+                      class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-juven-red"
+                    />
+                  </div>
+                  <div>
+                    <label for="prod-category" class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Categoría *</label>
+                    <select
+                      id="prod-category"
+                      class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-juven-red"
+                    >
+                      <option value="camisetas">Camisetas</option>
+                      <option value="shorts">Shorts y Conjuntos</option>
+                      <option value="abrigo">Abrigo y Accesorios</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="prod-badge" class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Etiqueta Destacada</label>
+                  <input
+                    type="text"
+                    id="prod-badge"
+                    placeholder="Ej: Nueva / Edición Oficial / Stock"
+                    class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-juven-red"
+                  />
+                </div>
+
+                <div>
+                  <label for="prod-desc" class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Descripción y Talles Disponibles *</label>
+                  <textarea
+                    id="prod-desc"
+                    rows="2"
+                    required
+                    placeholder="Ej: Tela microperforada con escudo bordado. Talles S al XXL en Secretaría."
+                    class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-juven-red"
+                  ></textarea>
+                </div>
+
+                <!-- Subida de Foto del Producto -->
+                <div class="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 space-y-2.5">
+                  <label class="block text-[11px] font-bold uppercase tracking-wider text-amber-300">
+                    Foto del Producto (Subir archivo o ruta)
+                  </label>
+                  <input
+                    type="file"
+                    id="prod-image-file"
+                    accept="image/*"
+                    onchange="handleProductImageFileChange(event)"
+                    class="block w-full text-xs text-slate-300 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-juven-blue file:text-white hover:file:bg-blue-600 cursor-pointer"
+                  />
+                  <input
+                    type="text"
+                    id="prod-image-url"
+                    oninput="handleProductImageUrlInput(this.value)"
+                    placeholder="O escribí URL / archivo en GitHub (ej: camiseta.jpg)"
+                    class="w-full px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-white text-xs focus:outline-none focus:border-juven-red"
+                  />
+                  <!-- Vista previa de la foto -->
+                  <div id="prod-image-preview-wrap" class="hidden pt-1 flex items-center gap-3">
+                    <img id="prod-image-preview" src="" alt="Vista previa" class="w-16 h-16 object-cover rounded-xl border border-slate-700 bg-white" />
+                    <button type="button" onclick="clearProductImagePreview()" class="text-xs text-red-400 hover:underline">
+                      Quitar foto
+                    </button>
+                  </div>
+                </div>
+
+                <button
+                  type="submit"
+                  id="product-submit-btn"
+                  class="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs uppercase tracking-wider shadow transition"
+                >
+                  + Publicar en la Tienda
+                </button>
+              </form>
+            </div>
+
+            <!-- Listado de Productos Publicados para Editar o Eliminar -->
+            <div class="lg:col-span-7 bg-slate-900 border border-slate-800 rounded-3xl p-6">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+                <h3 class="text-lg font-bold uppercase text-white">Productos Publicados en Catálogo</h3>
+                <span class="text-xs text-slate-400">Hacé clic en "Editar" para cambiar foto, precio o nombre</span>
+              </div>
+
+              <div id="admin-products-list" class="space-y-3 max-h-[560px] overflow-y-auto pr-1">
+                <!-- Renderizado dinámicamente -->
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- MÓDULO ADMIN 3: EDICIÓN DE TEXTOS GENERALES, CUOTAS Y DATOS BANCARIOS -->
+        <div id="admin-section-contenido" class="hidden bg-slate-900 border border-slate-800 rounded-3xl p-6">
+          <h3 class="text-lg font-bold uppercase text-white mb-1">Personalizar Textos, Cuotas y Datos Bancarios</h3>
+          <p class="text-xs text-slate-400 mb-6">Cualquier cambio que guardes se reflejará inmediatamente en toda la página web.</p>
+
+          <form onsubmit="handleSaveSiteConfig(event)" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- Columna Portada y Secretaría -->
+            <div class="space-y-4">
+              <h4 class="text-xs font-extrabold uppercase tracking-wider text-amber-400 border-b border-slate-800 pb-2">Portada y Secretaría</h4>
+
+              <div>
+                <label class="block text-[11px] font-bold uppercase text-slate-400 mb-1">Título Principal Portada</label>
+                <input type="text" id="cfg-hero-title" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm" />
+              </div>
+
+              <div>
+                <label class="block text-[11px] font-bold uppercase text-slate-400 mb-1">Texto Bienvenida Portada</label>
+                <textarea id="cfg-hero-desc" rows="3" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm"></textarea>
+              </div>
+
+              <div>
+                <label class="block text-[11px] font-bold uppercase text-slate-400 mb-1">Horarios y Dirección de Secretaría (Tienda)</label>
+                <input type="text" id="cfg-secretaria" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm" />
+              </div>
+            </div>
+
+            <!-- Columna Banco y Valores de Cuota -->
+            <div class="space-y-4">
+              <h4 class="text-xs font-extrabold uppercase tracking-wider text-amber-400 border-b border-slate-800 pb-2">Cuenta Bancaria y Valor de Cuotas</h4>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <label class="block text-[11px] font-bold uppercase text-slate-400 mb-1">Alias Transferencia</label>
+                  <input type="text" id="cfg-alias" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white font-mono text-sm" />
+                </div>
+                <div>
+                  <label class="block text-[11px] font-bold uppercase text-slate-400 mb-1">CBU</label>
+                  <input type="text" id="cfg-cbu" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white font-mono text-sm" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <label class="block text-[11px] font-bold uppercase text-slate-400 mb-1">Titular Cuenta</label>
+                  <input type="text" id="cfg-holder" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm" />
+                </div>
+                <div>
+                  <label class="block text-[11px] font-bold uppercase text-slate-400 mb-1">Banco</label>
+                  <input type="text" id="cfg-bank" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-3 gap-3 pt-1">
+                <div>
+                  <label class="block text-[11px] font-bold uppercase text-slate-400 mb-1">Cuota Cadete ($)</label>
+                  <input type="number" id="cfg-price-cadete" min="0" step="100" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm" />
+                </div>
+                <div>
+                  <label class="block text-[11px] font-bold uppercase text-slate-400 mb-1">Cuota Activo ($)</label>
+                  <input type="number" id="cfg-price-activo" min="0" step="100" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm" />
+                </div>
+                <div>
+                  <label class="block text-[11px] font-bold uppercase text-slate-400 mb-1">Cuota Familiar ($)</label>
+                  <input type="number" id="cfg-price-familiar" min="0" step="100" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm" />
+                </div>
+              </div>
+            </div>
+
+            <div class="md:col-span-2 flex justify-end pt-2">
+              <button type="submit" class="px-6 py-3 rounded-xl bg-juven-red hover:bg-juven-darkred text-white font-bold text-xs uppercase tracking-wider shadow transition">
+                Guardar Todos los Cambios en la Web
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL CARNET DIGITAL OFICIAL DE SOCIO -->
+  <div id="card-modal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full overflow-hidden shadow-2xl">
+      <div class="p-4 bg-juven-navy text-white flex items-center justify-between">
+        <span class="font-sport uppercase font-bold tracking-wider">Carnet Oficial de Socio</span>
+        <button type="button" onclick="closeCardModal()" class="p-1.5 rounded-lg hover:bg-white/10">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="digital-card-content" class="p-6"></div>
+    </div>
+  </div>
+
+  <!-- CONTENEDOR DE NOTIFICACIONES TOAST -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 space-y-2 max-w-sm"></div>
+
+  <!-- LÓGICA JAVASCRIPT CON BASE DE DATOS EN LA NUBE EN TIEMPO REAL -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import { getFirestore, doc, setDoc, updateDoc, deleteDoc, onSnapshot, collection } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    // =========================================================================
+    // 1. CONFIGURACIÓN DE BASE DE DATOS EN LA NUBE
+    // =========================================================================
+    // Si subís este archivo a GitHub Pages, pegá tu firebaseConfig gratuito aquí:
+    const MANUAL_FIREBASE_CONFIG = null;
+    /* Ejemplo para GitHub Pages (reemplazá null arriba por tus datos gratuitos):
+    const MANUAL_FIREBASE_CONFIG = {
+      apiKey: "TU_API_KEY",
+      authDomain: "tu-proyecto.firebaseapp.com",
+      projectId: "tu-proyecto",
+      storageBucket: "tu-proyecto.appspot.com",
+      messagingSenderId: "123456789",
+      appId: "1:123456789:web:abcdef"
+    };
+    */
+
+    const ADMIN_CREDENTIALS = {
+      user: 'admin',
+      pass: 'juventud2026'
+    };
+
+    const DEFAULT_SITE_CONFIG = {
+      heroTitle: 'EL ORGULLO TRICOLOR DE SUIPACHA',
+      heroDesc: 'Bienvenido a la casa digital de Juventud de Suipacha. Conocé nuestra historia como "El Lechero", sumate como socio abonando fácil por transferencia bancaria y conocé toda la indumentaria oficial disponible en secretaría.',
+      secretariaInfo: 'Secretaría del Club Juventud de Suipacha • Lunes a Viernes de 17:30 a 20:30 hs.',
+      bankHolder: 'Club Juventud de Suipacha',
+      bankName: 'Banco de la Provincia de Buenos Aires',
+      bankAlias: 'JUVENTUD.SUIPACHA.OK',
+      bankCbu: '0140347101674805123498',
+      prices: {
+        cadete: 4000,
+        activo: 6500,
+        familiar: 14000
+      }
+    };
+
+    const DEFAULT_MEMBERS = [
+      {
+        id: 'SOC-101',
+        memberNumber: '0146',
+        name: 'Martín Carretto',
+        dni: '34567890',
+        phone: '2324 489120',
+        email: 'martin.carretto@email.com',
+        plan: 'Socio Activo',
+        amount: 6500,
+        transferRef: 'TRF-7741290',
+        sender: 'Martín Carretto (Banco Provincia)',
+        date: '08/12/2026',
+        createdAt: 1700000001000,
+        status: 'active'
+      },
+      {
+        id: 'SOC-102',
+        memberNumber: '0147',
+        name: 'Sofía Lawler',
+        dni: '39112233',
+        phone: '2324 510984',
+        email: 'sofia.lawler@email.com',
+        plan: 'Grupo Familiar',
+        amount: 14000,
+        transferRef: 'TRF-8812044',
+        sender: 'Sofía Lawler (Cuenta DNI)',
+        date: '09/12/2026',
+        createdAt: 1700000002000,
+        status: 'active'
+      },
+      {
+        id: 'SOC-103',
+        memberNumber: null,
+        name: 'Facundo Mangone',
+        dni: '40223344',
+        phone: '2324 620115',
+        email: 'facu.mangone@email.com',
+        plan: 'Socio Activo',
+        amount: 6500,
+        transferRef: 'TRF-9034112',
+        sender: 'Facundo Mangone (Mercado Pago)',
+        date: '09/12/2026',
+        createdAt: 1700000003000,
+        status: 'pending'
+      }
+    ];
+
+    const DEFAULT_PRODUCTS = [
+      {
+        id: 'prod-1',
+        name: 'Camiseta Titular Tricolor 2026',
+        category: 'camisetas',
+        price: 42000,
+        badge: 'Edición Oficial',
+        description: 'Bastones verticales azul marino, rojo y blanco con escudo oficial bordado. Talles S al XXL.',
+        svgType: 'jersey-home',
+        imageUrl: '',
+        createdAt: 1700000001000
+      },
+      {
+        id: 'prod-2',
+        name: 'Camiseta Alternativa "El Lechero"',
+        category: 'camisetas',
+        price: 39500,
+        badge: 'Nueva',
+        description: 'Diseño blanco puro con banda diagonal azul y roja en el pecho. Tela microperforada.',
+        svgType: 'jersey-away',
+        imageUrl: '',
+        createdAt: 1700000002000
+      },
+      {
+        id: 'prod-3',
+        name: 'Short Oficial de Juego Azul',
+        category: 'shorts',
+        price: 22000,
+        badge: 'Primera Div.',
+        description: 'Short azul marino con vivos laterales rojos y blancos, cintura elástica y escudo estampado.',
+        svgType: 'short-navy',
+        imageUrl: '',
+        createdAt: 1700000003000
+      },
+      {
+        id: 'prod-4',
+        name: 'Short Alternativo Blanco Tricolor',
+        category: 'shorts',
+        price: 21500,
+        badge: 'Stock',
+        description: 'Short blanco con detalles en azul y rojo en botamanga. Ideal para entrenamiento y partido.',
+        svgType: 'short-white',
+        imageUrl: '',
+        createdAt: 1700000004000
+      },
+      {
+        id: 'prod-5',
+        name: 'Campera Rompevientos Tricolor',
+        category: 'abrigo',
+        price: 54000,
+        badge: 'Invierno',
+        description: 'Campera impermeable azul marino con recortes rojos y blancos, capucha y bolsillos con cierre.',
+        svgType: 'jacket',
+        imageUrl: '',
+        createdAt: 1700000005000
+      },
+      {
+        id: 'prod-6',
+        name: 'Gorra Oficial Escudo Bordado',
+        category: 'abrigo',
+        price: 15000,
+        badge: 'Accesorio',
+        description: 'Gorra visera curva azul marino con escudo de Juventud de Suipacha bordado en relieve.',
+        svgType: 'cap',
+        imageUrl: '',
+        createdAt: 1700000006000
+      }
+    ];
+
+    const appState = {
+      isAdminLoggedIn: false,
+      adminFilter: 'all',
+      currentStoreFilter: 'todos',
+      tempUploadedImageUrl: '',
+      cloudReady: false,
+      siteConfig: JSON.parse(JSON.stringify(DEFAULT_SITE_CONFIG)),
+      members: [...DEFAULT_MEMBERS],
+      products: [...DEFAULT_PRODUCTS]
+    };
+
+    window.appState = appState;
+
+    // Variables de conexión en la nube
+    const appId = typeof __app_id !== 'undefined' ? __app_id : 'juventud-suipacha-oficial';
+    let db = null;
+    let auth = null;
+    let currentUser = null;
+    let seededMembersOnce = false;
+    let seededProductsOnce = false;
+    let seededConfigOnce = false;
+
+    function updateSyncBadge(status, text) {
+      const badge = document.getElementById('cloud-sync-badge');
+      if (!badge) return;
+      const dotColor =
+        status === 'online'
+          ? 'bg-emerald-400'
+          : status === 'offline'
+          ? 'bg-amber-400'
+          : 'bg-blue-400 animate-pulse';
+      badge.innerHTML = `<span class="w-2 h-2 rounded-full ${dotColor}"></span><span>${text}</span>`;
+    }
+
+    async function initCloudDatabase() {
+      try {
+        let firebaseConfig = null;
+        if (typeof __firebase_config !== 'undefined' && __firebase_config) {
+          firebaseConfig = JSON.parse(__firebase_config);
+        } else if (MANUAL_FIREBASE_CONFIG) {
+          firebaseConfig = MANUAL_FIREBASE_CONFIG;
+        }
+
+        if (!firebaseConfig) {
+          updateSyncBadge('offline', 'Modo demostración (configurá tu nube para GitHub)');
+          return;
+        }
+
+        const app = initializeApp(firebaseConfig);
+        auth = getAuth(app);
+        db = getFirestore(app);
+
+        // Regla obligatoria: autenticar primero antes de consultar o escribir
+        if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+          await signInWithCustomToken(auth, __initial_auth_token);
+        } else {
+          await signInAnonymously(auth);
+        }
+
+        onAuthStateChanged(auth, (user) => {
+          currentUser = user;
+          if (user) {
+            appState.cloudReady = true;
+            updateSyncBadge('online', 'Guardado automático en la nube activo');
+            subscribeToRealtimeCollections();
+          }
+        });
+      } catch (err) {
+        console.error('Error iniciando conexión en la nube:', err);
+        updateSyncBadge('offline', 'Sin conexión a la nube');
+      }
+    }
+
+    function subscribeToRealtimeCollections() {
+      if (!currentUser || !db) return;
+
+      // 1. Escuchar cambios en tiempo real de Configuración General
+      const configDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'config', 'main');
+      onSnapshot(
+        configDocRef,
+        async (docSnap) => {
+          if (docSnap.exists()) {
+            const data = docSnap.data();
+            appState.siteConfig = {
+              ...DEFAULT_SITE_CONFIG,
+              ...data,
+              prices: {
+                ...DEFAULT_SITE_CONFIG.prices,
+                ...(data.prices || {})
+              }
+            };
+            applySiteConfigToDOM();
+            if (appState.isAdminLoggedIn) populateSiteConfigForm();
+          } else if (!seededConfigOnce) {
+            seededConfigOnce = true;
+            try {
+              await setDoc(configDocRef, DEFAULT_SITE_CONFIG);
+            } catch (e) {
+              console.error('Error inicializando configuración:', e);
+            }
+          }
+        },
+        (error) => {
+          console.error('Error escuchando configuración:', error);
+        }
+      );
+
+      // 2. Escuchar cambios en tiempo real del Padrón de Socios
+      const membersColRef = collection(db, 'artifacts', appId, 'public', 'data', 'members');
+      onSnapshot(
+        membersColRef,
+        async (snapshot) => {
+          if (snapshot.empty && !seededMembersOnce) {
+            seededMembersOnce = true;
+            try {
+              for (const m of DEFAULT_MEMBERS) {
+                await setDoc(doc(db, 'artifacts', appId, 'public', 'data', 'members', m.id), m);
+              }
+            } catch (e) {
+              console.error('Error inicializando socios:', e);
+            }
+            return;
+          }
+
+          const loadedMembers = [];
+          snapshot.forEach((docItem) => {
+            loadedMembers.push({ id: docItem.id, ...docItem.data() });
+          });
+          // Ordenar en memoria de más reciente a más antiguo
+          loadedMembers.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+          appState.members = loadedMembers;
+          updateAdminDashboard();
+        },
+        (error) => {
+          console.error('Error escuchando socios:', error);
+        }
+      );
+
+      // 3. Escuchar cambios en tiempo real de Productos de la Tienda
+      const productsColRef = collection(db, 'artifacts', appId, 'public', 'data', 'products');
+      onSnapshot(
+        productsColRef,
+        async (snapshot) => {
+          if (snapshot.empty && !seededProductsOnce) {
+            seededProductsOnce = true;
+            try {
+              for (const p of DEFAULT_PRODUCTS) {
+                await setDoc(doc(db, 'artifacts', appId, 'public', 'data', 'products', p.id), p);
+              }
+            } catch (e) {
+              console.error('Error inicializando productos:', e);
+            }
+            return;
+          }
+
+          const loadedProducts = [];
+          snapshot.forEach((docItem) => {
+            loadedProducts.push({ id: docItem.id, ...docItem.data() });
+          });
+          loadedProducts.sort((a, b) => (a.createdAt || 0) - (b.createdAt || 0));
+          appState.products = loadedProducts;
+          renderStoreProducts();
+          updateAdminDashboard();
+        },
+        (error) => {
+          console.error('Error escuchando productos:', error);
+        }
+      );
+    }
+
+    // =========================================================================
+    // 2. UTILIDADES DE INTERFAZ
+    // =========================================================================
+    function showToast(message, type = 'success') {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      const bgClass =
+        type === 'success'
+          ? 'bg-emerald-600 text-white'
+          : type === 'error'
+          ? 'bg-red-600 text-white'
+          : 'bg-juven-navy text-white';
+
+      toast.className = `${bgClass} px-4 py-3 rounded-2xl shadow-xl text-xs sm:text-sm font-semibold flex items-center gap-2.5 animate-toast`;
+      toast.innerHTML = `
+        <span>${type === 'success' ? '✓' : type === 'error' ? '!' : 'ℹ'}</span>
+        <span>${message}</span>
+      `;
+      container.appendChild(toast);
+
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transition = 'opacity 0.3s ease';
+        setTimeout(() => toast.remove(), 300);
+      }, 3400);
+    }
+
+    function copyText(text, successMsg) {
+      const tempInput = document.createElement('textarea');
+      tempInput.value = text;
+      tempInput.style.position = 'fixed';
+      tempInput.style.left = '-9999px';
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg, 'success');
+      } catch (err) {
+        showToast('No se pudo copiar automáticamente. Copialo manualmente.', 'error');
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      menu.classList.toggle('hidden');
+    }
+
+    function formatCurrency(num) {
+      return '$' + Number(num).toLocaleString('es-AR');
+    }
+
+    // =========================================================================
+    // 3. SISTEMA DE ASOCIACIÓN Y CONSULTA DE CARNET
+    // =========================================================================
+    function selectPlanByKey(planKey) {
+      const planMap = {
+        cadete: { name: 'Cadete / Infantil', price: appState.siteConfig.prices.cadete },
+        activo: { name: 'Socio Activo', price: appState.siteConfig.prices.activo },
+        familiar: { name: 'Grupo Familiar', price: appState.siteConfig.prices.familiar }
+      };
+      const chosen = planMap[planKey];
+      if (!chosen) return;
+
+      const select = document.getElementById('reg-plan');
+      select.value = `${chosen.name}|${chosen.price}`;
+      highlightPlanCards(chosen.name);
+      document.getElementById('member-registration-form').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      showToast(`Seleccionaste: ${chosen.name} (${formatCurrency(chosen.price)}/mes)`, 'info');
+    }
+
+    function syncPlanFromSelect() {
+      const val = document.getElementById('reg-plan').value;
+      const [planName] = val.split('|');
+      highlightPlanCards(planName);
+    }
+
+    function highlightPlanCards(selectedName) {
+      const mapping = {
+        'Cadete / Infantil': 'plan-card-cadete',
+        'Socio Activo': 'plan-card-activo',
+        'Grupo Familiar': 'plan-card-familiar'
+      };
+
+      Object.entries(mapping).forEach(([name, elementId]) => {
+        const card = document.getElementById(elementId);
+        const btn = card.querySelector('button');
+        if (name === selectedName) {
+          card.classList.add('ring-4', 'ring-juven-red/40');
+          btn.textContent = 'Plan Seleccionado ✓';
+        } else {
+          card.classList.remove('ring-4', 'ring-juven-red/40');
+          btn.textContent = 'Seleccionar Plan';
+        }
+      });
+    }
+
+    async function handleMemberRegistration(event) {
+      event.preventDefault();
+
+      const name = document.getElementById('reg-name').value.trim();
+      const dni = document.getElementById('reg-dni').value.trim();
+      const phone = document.getElementById('reg-phone').value.trim();
+      const email = document.getElementById('reg-email').value.trim();
+      const [plan, priceStr] = document.getElementById('reg-plan').value.split('|');
+      const transferRef = document.getElementById('reg-transfer-ref').value.trim().toUpperCase();
+      const sender = document.getElementById('reg-sender').value.trim();
+
+      const existing = appState.members.find((m) => m.dni === dni);
+      if (existing) {
+        showToast(`El DNI ${dni} ya posee una solicitud (${existing.status === 'active' ? 'Socio Activo' : 'Pendiente'}).`, 'error');
+        return;
+      }
+
+      const today = new Date();
+      const dateStr = today.toLocaleDateString('es-AR');
+      const newId = 'SOC-' + Date.now();
+      const newRequest = {
+        id: newId,
+        memberNumber: null,
+        name,
+        dni,
+        phone,
+        email,
+        plan,
+        amount: Number(priceStr),
+        transferRef,
+        sender,
+        date: dateStr,
+        createdAt: Date.now(),
+        status: 'pending'
+      };
+
+      if (currentUser && db) {
+        try {
+          await setDoc(doc(db, 'artifacts', appId, 'public', 'data', 'members', newId), newRequest);
+        } catch (err) {
+          console.error('Error guardando solicitud:', err);
+          showToast('Hubo un error al guardar en la nube. Intentá nuevamente.', 'error');
+          return;
+        }
+      } else {
+        appState.members.unshift(newRequest);
+        updateAdminDashboard();
+      }
+
+      const receiptEl = document.getElementById('registration-receipt');
+      receiptEl.classList.remove('hidden');
+      receiptEl.innerHTML = `
+        <div class="flex items-start gap-3">
+          <div class="w-8 h-8 rounded-full bg-emerald-600 text-white flex items-center justify-center font-bold flex-shrink-0">✓</div>
+          <div class="space-y-1 text-sm">
+            <h4 class="font-bold text-base text-emerald-900">¡Solicitud Guardada con Éxito!</h4>
+            <p><strong>Solicitante:</strong> ${name} (DNI ${dni})</p>
+            <p><strong>Categoría:</strong> ${plan} — ${formatCurrency(newRequest.amount)}</p>
+            <p><strong>Comprobante Informado:</strong> <span class="font-mono font-bold">${transferRef}</span></p>
+            <p class="text-xs text-emerald-800 pt-1">
+              Tus datos quedaron registrados. El administrador verificará la transferencia y activará tu carnet oficial.
+            </p>
+          </div>
+        </div>
+      `;
+
+      event.target.reset();
+      showToast('Solicitud guardada correctamente. Pendiente de verificación.', 'success');
+    }
+
+    function quickCheckDni(dni) {
+      document.getElementById('lookup-dni').value = dni;
+      checkMemberStatus(new Event('submit'));
+    }
+
+    function checkMemberStatus(event) {
+      event.preventDefault();
+      const dni = document.getElementById('lookup-dni').value.trim();
+      const resultBox = document.getElementById('lookup-result');
+      const member = appState.members.find((m) => m.dni === dni);
+
+      resultBox.classList.remove('hidden');
+
+      if (!member) {
+        resultBox.innerHTML = `
+          <div class="p-3.5 rounded-2xl bg-red-950/70 border border-red-400/40 text-xs text-red-200">
+            No encontramos ningún registro con el DNI <strong>${dni}</strong>. Completá el formulario de la derecha para asociarte.
+          </div>
+        `;
+        return;
+      }
+
+      if (member.status === 'pending') {
+        resultBox.innerHTML = `
+          <div class="p-4 rounded-2xl bg-amber-500/20 border border-amber-400/50 text-xs space-y-1.5">
+            <span class="inline-block px-2 py-0.5 rounded bg-amber-400 text-juven-navy font-extrabold uppercase text-[10px]">Pendiente de Verificación</span>
+            <p class="font-bold text-white text-sm">${member.name}</p>
+            <p class="text-blue-100">Estamos corroborando tu transferencia <span class="font-mono">${member.transferRef}</span> (${formatCurrency(member.amount)}).</p>
+          </div>
+        `;
+      } else {
+        resultBox.innerHTML = `
+          <div class="p-4 rounded-2xl bg-emerald-500/20 border border-emerald-400/50 text-xs space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="px-2 py-0.5 rounded bg-emerald-400 text-juven-navy font-extrabold uppercase text-[10px]">Socio Activo ✓</span>
+              <span class="font-mono font-bold text-amber-300">N° ${member.memberNumber}</span>
+            </div>
+            <p class="font-bold text-white text-sm">${member.name} • ${member.plan}</p>
+            <button type="button" onclick="openMemberCardModal('${member.dni}')" class="w-full py-2 rounded-xl bg-white text-juven-navy font-bold hover:bg-blue-50 transition">
+              Ver Carnet Digital Oficial
+            </button>
+          </div>
+        `;
+      }
+    }
+
+    function openMemberCardModal(dni) {
+      const member = appState.members.find((m) => m.dni === dni);
+      if (!member) return;
+
+      const content = document.getElementById('digital-card-content');
+      content.innerHTML = `
+        <div class="rounded-2xl overflow-hidden shadow-xl border-2 border-juven-navy bg-gradient-to-br from-juven-navy via-juven-blue to-juven-red text-white p-5 relative">
+          <div class="flex items-center justify-between border-b border-white/20 pb-3 mb-4">
+            <div>
+              <span class="text-[10px] uppercase tracking-widest text-amber-300 font-bold block">Carnet Oficial de Socio</span>
+              <h4 class="font-sport text-xl font-bold uppercase">Juventud de Suipacha</h4>
+            </div>
+            <span class="px-2.5 py-1 rounded-lg bg-white text-juven-navy font-mono font-extrabold text-xs">
+              N° ${member.memberNumber || '0000'}
+            </span>
+          </div>
+
+          <div class="space-y-2 text-sm">
+            <div>
+              <span class="text-[10px] uppercase text-blue-200 block">Titular</span>
+              <span class="font-bold text-lg">${member.name}</span>
+            </div>
+            <div class="grid grid-cols-2 gap-2 pt-1">
+              <div>
+                <span class="text-[10px] uppercase text-blue-200 block">DNI</span>
+                <span class="font-mono font-semibold">${member.dni}</span>
+              </div>
+              <div>
+                <span class="text-[10px] uppercase text-blue-200 block">Categoría</span>
+                <span class="font-semibold">${member.plan}</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-5 pt-3 border-t border-white/20 flex items-center justify-between text-[11px]">
+            <span class="text-emerald-300 font-bold">● CUOTA AL DÍA</span>
+            <span class="text-blue-100">Suipacha, Buenos Aires</span>
+          </div>
+        </div>
+      `;
+      document.getElementById('card-modal').classList.remove('hidden');
+    }
+
+    function closeCardModal() {
+      document.getElementById('card-modal').classList.add('hidden');
+    }
+
+    // =========================================================================
+    // 4. CATÁLOGO OFICIAL DE INDUMENTARIA (VENTA EN SECRETARÍA)
+    // =========================================================================
+    function getProductIllustrationSVG(type) {
+      switch (type) {
+        case 'jersey-home':
+          return `
+            <svg viewBox="0 0 200 180" class="w-40 h-36 mx-auto drop-shadow-md">
+              <path d="M55,25 L80,18 Q100,32 120,18 L145,25 L175,55 L155,75 L140,60 L140,160 L60,160 L60,60 L45,75 L25,55 Z" fill="#0A1E4A" stroke="#0A1E4A" stroke-width="3"/>
+              <rect x="74" y="23" width="13" height="136" fill="#FFFFFF"/>
+              <rect x="87" y="26" width="26" height="133" fill="#D61C29"/>
+              <rect x="113" y="23" width="13" height="136" fill="#FFFFFF"/>
+              <path d="M80,18 Q100,34 120,18" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+              <circle cx="116" cy="58" r="8" fill="#0A1E4A" stroke="#FFFFFF" stroke-width="1.5"/>
+            </svg>`;
+        case 'jersey-away':
+          return `
+            <svg viewBox="0 0 200 180" class="w-40 h-36 mx-auto drop-shadow-md">
+              <path d="M55,25 L80,18 Q100,32 120,18 L145,25 L175,55 L155,75 L140,60 L140,160 L60,160 L60,60 L45,75 L25,55 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+              <polygon points="60,45 140,115 140,138 60,68" fill="#0A1E4A"/>
+              <polygon points="60,68 140,138 140,152 60,82" fill="#D61C29"/>
+              <path d="M80,18 Q100,34 120,18" fill="none" stroke="#0A1E4A" stroke-width="4"/>
+              <circle cx="118" cy="54" r="8" fill="#D61C29" stroke="#0A1E4A" stroke-width="1.5"/>
+            </svg>`;
+        case 'short-navy':
+          return `
+            <svg viewBox="0 0 200 180" class="w-40 h-36 mx-auto drop-shadow-md">
+              <path d="M52,35 H148 L162,140 L108,140 L100,95 L92,140 L38,140 Z" fill="#0A1E4A"/>
+              <rect x="52" y="35" width="96" height="12" fill="#D61C29"/>
+              <line x1="146" y1="47" x2="158" y2="140" stroke="#FFFFFF" stroke-width="4"/>
+              <line x1="54" y1="47" x2="42" y2="140" stroke="#FFFFFF" stroke-width="4"/>
+              <circle cx="132" cy="122" r="7" fill="#D61C29" stroke="#FFFFFF" stroke-width="1.5"/>
+            </svg>`;
+        case 'short-white':
+          return `
+            <svg viewBox="0 0 200 180" class="w-40 h-36 mx-auto drop-shadow-md">
+              <path d="M52,35 H148 L162,140 L108,140 L100,95 L92,140 L38,140 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+              <rect x="52" y="35" width="96" height="12" fill="#0A1E4A"/>
+              <line x1="146" y1="47" x2="158" y2="140" stroke="#D61C29" stroke-width="4"/>
+              <line x1="54" y1="47" x2="42" y2="140" stroke="#D61C29" stroke-width="4"/>
+              <circle cx="132" cy="122" r="7" fill="#0A1E4A"/>
+            </svg>`;
+        case 'jacket':
+          return `
+            <svg viewBox="0 0 200 180" class="w-40 h-36 mx-auto drop-shadow-md">
+              <path d="M55,24 L82,16 H118 L145,24 L176,65 L154,82 L140,62 L140,162 L60,162 L60,62 L46,82 L24,65 Z" fill="#0A1E4A"/>
+              <polygon points="60,80 140,80 140,104 60,104" fill="#D61C29"/>
+              <line x1="60" y1="106" x2="140" y2="106" stroke="#FFFFFF" stroke-width="4"/>
+              <line x1="100" y1="18" x2="100" y2="162" stroke="#FFFFFF" stroke-width="2.5"/>
+            </svg>`;
+        default:
+          return `
+            <svg viewBox="0 0 200 180" class="w-40 h-36 mx-auto drop-shadow-md">
+              <path d="M45,105 C45,60 155,60 155,105 Z" fill="#0A1E4A"/>
+              <path d="M35,105 Q100,122 175,112 Q155,96 145,102 L45,105 Z" fill="#D61C29"/>
+              <circle cx="100" cy="84" r="11" fill="#FFFFFF" stroke="#D61C29" stroke-width="2"/>
+              <text x="100" y="88" text-anchor="middle" fill="#0A1E4A" font-family="Oswald, sans-serif" font-weight="700" font-size="10">JS</text>
+            </svg>`;
+      }
+    }
+
+    function filterStore(category) {
+      appState.currentStoreFilter = category;
+      document.querySelectorAll('.store-filter-btn').forEach((btn) => {
+        if (btn.dataset.filter === category) {
+          btn.className = 'store-filter-btn active px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider bg-juven-navy text-white transition';
+        } else {
+          btn.className = 'store-filter-btn px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider bg-slate-100 text-slate-700 hover:bg-slate-200 transition';
+        }
+      });
+      renderStoreProducts(category);
+    }
+
+    function renderStoreProducts(categoryFilter = appState.currentStoreFilter) {
+      const grid = document.getElementById('store-grid');
+      if (!grid) return;
+
+      const filtered =
+        categoryFilter === 'todos'
+          ? appState.products
+          : appState.products.filter((p) => p.category === categoryFilter);
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full text-center py-12 bg-juven-ice rounded-3xl border border-slate-200">
+            <p class="font-bold text-juven-navy">No hay prendas publicadas en esta categoría por el momento.</p>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered
+        .map((product) => {
+          const hasPhoto = product.imageUrl && product.imageUrl.trim() !== '';
+          const visualBlock = hasPhoto
+            ? `<img
+                src="${product.imageUrl}"
+                alt="${product.name}"
+                class="w-full h-52 object-cover rounded-2xl mx-auto group-hover:scale-105 transition duration-300"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden py-2 group-hover:scale-105 transition duration-300">
+                ${getProductIllustrationSVG(product.svgType)}
+              </div>`
+            : `<div class="py-2 group-hover:scale-105 transition duration-300">
+                ${getProductIllustrationSVG(product.svgType)}
+              </div>`;
+
+          return `
+          <div class="bg-juven-ice rounded-3xl border border-slate-200 overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-xl transition group">
+            <div>
+              <div class="bg-white p-5 relative border-b border-slate-200/70">
+                ${
+                  product.badge
+                    ? `<span class="absolute top-4 left-4 z-10 text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-juven-navy text-white shadow-sm">
+                        ${product.badge}
+                      </span>`
+                    : ''
+                }
+                ${visualBlock}
+              </div>
+
+              <div class="p-6 pb-3">
+                <h3 class="text-xl font-bold text-juven-navy uppercase">${product.name}</h3>
+                <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">${product.description}</p>
+              </div>
+            </div>
+
+            <div class="p-6 pt-3 space-y-3">
+              <div class="flex items-center justify-between border-t border-slate-200/80 pt-3">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Valor Referencia</span>
+                <span class="font-sport text-2xl font-bold text-juven-red">${formatCurrency(product.price)}</span>
+              </div>
+
+              <div class="w-full py-2.5 px-3 rounded-xl bg-white border border-slate-200 text-juven-navy font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2">
+                <svg class="w-4 h-4 text-juven-red flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                <span>Compra presencial en Secretaría</span>
+              </div>
+            </div>
+          </div>
+        `;
+        })
+        .join('');
+    }
+
+    // =========================================================================
+    // 5. PANEL DE ADMINISTRACIÓN (LOGIN + SOCIOS + TIENDA + TEXTOS)
+    // =========================================================================
+    function toggleAdminPanel(forceState) {
+      const panel = document.getElementById('panel-admin');
+      const shouldShow = typeof forceState === 'boolean' ? forceState : panel.classList.contains('hidden');
+      if (shouldShow) {
+        panel.classList.remove('hidden');
+        panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      } else {
+        panel.classList.add('hidden');
+      }
+    }
+
+    function togglePasswordVisibility() {
+      const passInput = document.getElementById('admin-pass');
+      passInput.type = passInput.type === 'password' ? 'text' : 'password';
+    }
+
+    function handleAdminLogin(event) {
+      event.preventDefault();
+      const user = document.getElementById('admin-user').value.trim();
+      const pass = document.getElementById('admin-pass').value;
+      const errorBox = document.getElementById('admin-login-error');
+
+      if (user === ADMIN_CREDENTIALS.user && pass === ADMIN_CREDENTIALS.pass) {
+        appState.isAdminLoggedIn = true;
+        errorBox.classList.add('hidden');
+        document.getElementById('admin-login-box').classList.add('hidden');
+        document.getElementById('admin-dashboard').classList.remove('hidden');
+        updateAdminDashboard();
+        populateSiteConfigForm();
+        showToast('Bienvenido al Panel de Gestión Interna Tricolor.', 'success');
+      } else {
+        errorBox.classList.remove('hidden');
+        showToast('Credenciales inválidas.', 'error');
+      }
+    }
+
+    function handleAdminLogout() {
+      appState.isAdminLoggedIn = false;
+      document.getElementById('admin-user').value = '';
+      document.getElementById('admin-pass').value = '';
+      document.getElementById('admin-dashboard').classList.add('hidden');
+      document.getElementById('admin-login-box').classList.remove('hidden');
+      showToast('Sesión de administrador cerrada.', 'info');
+    }
+
+    function switchAdminSection(sectionName) {
+      ['socios', 'tienda', 'contenido'].forEach((sec) => {
+        const container = document.getElementById(`admin-section-${sec}`);
+        const btn = document.getElementById(`admin-main-tab-${sec}`);
+        if (sec === sectionName) {
+          container.classList.remove('hidden');
+          btn.className = 'px-5 py-2.5 rounded-xl text-xs font-extrabold uppercase tracking-wider bg-juven-red text-white shadow transition';
+        } else {
+          container.classList.add('hidden');
+          btn.className = 'px-5 py-2.5 rounded-xl text-xs font-extrabold uppercase tracking-wider bg-slate-800 text-slate-300 hover:bg-slate-700 transition';
+        }
+      });
+
+      if (sectionName === 'tienda') {
+        renderAdminProductsList();
+      } else if (sectionName === 'contenido') {
+        populateSiteConfigForm();
+      }
+    }
+
+    function setAdminFilter(filter) {
+      appState.adminFilter = filter;
+      ['all', 'pending', 'active'].forEach((tab) => {
+        const el = document.getElementById(`admin-tab-${tab}`);
+        if (tab === filter) {
+          el.className = 'admin-tab px-4 py-2 rounded-xl text-xs font-bold uppercase bg-juven-red text-white';
+        } else {
+          el.className = 'admin-tab px-4 py-2 rounded-xl text-xs font-bold uppercase bg-slate-800 text-slate-300 hover:bg-slate-700';
+        }
+      });
+      renderAdminTable();
+    }
+
+    function getNextAvailableMemberNumber() {
+      const existingNums = appState.members
+        .filter((m) => m.memberNumber)
+        .map((m) => parseInt(m.memberNumber, 10))
+        .filter((n) => !isNaN(n));
+      const highest = existingNums.length > 0 ? Math.max(...existingNums) : 147;
+      return String(highest + 1).padStart(4, '0');
+    }
+
+    async function approveMemberPayment(memberId) {
+      const member = appState.members.find((m) => m.id === memberId);
+      if (!member || member.status === 'active') return;
+
+      const assignedNumber = getNextAvailableMemberNumber();
+
+      if (currentUser && db) {
+        try {
+          await updateDoc(doc(db, 'artifacts', appId, 'public', 'data', 'members', memberId), {
+            status: 'active',
+            memberNumber: assignedNumber
+          });
+        } catch (err) {
+          console.error('Error aprobando socio:', err);
+          showToast('Error al guardar el alta en la nube.', 'error');
+          return;
+        }
+      } else {
+        member.status = 'active';
+        member.memberNumber = assignedNumber;
+        updateAdminDashboard();
+      }
+
+      showToast(`Pago verificado. ¡${member.name} dado de alta como Socio N° ${assignedNumber}!`, 'success');
+    }
+
+    async function removeMemberRecord(memberId) {
+      const index = appState.members.findIndex((m) => m.id === memberId);
+      if (index === -1) return;
+      const removed = appState.members[index];
+
+      if (currentUser && db) {
+        try {
+          await deleteDoc(doc(db, 'artifacts', appId, 'public', 'data', 'members', memberId));
+        } catch (err) {
+          console.error('Error eliminando registro:', err);
+          showToast('No se pudo eliminar el registro.', 'error');
+          return;
+        }
+      } else {
+        appState.members.splice(index, 1);
+        updateAdminDashboard();
+      }
+
+      showToast(`Registro de ${removed.name} eliminado.`, 'info');
+    }
+
+    function updateAdminDashboard() {
+      const pendingCount = appState.members.filter((m) => m.status === 'pending').length;
+      const activeMembers = appState.members.filter((m) => m.status === 'active');
+      const totalRevenue = activeMembers.reduce((sum, m) => sum + Number(m.amount || 0), 0);
+
+      document.getElementById('kpi-pending').textContent = pendingCount;
+      document.getElementById('kpi-active').textContent = activeMembers.length;
+      document.getElementById('kpi-revenue').textContent = formatCurrency(totalRevenue);
+      document.getElementById('kpi-products').textContent = appState.products.length;
+
+      renderAdminTable();
+      renderAdminProductsList();
+    }
+
+    // --- Gestión de Productos en Admin (con compresión para guardar fotos en la nube) ---
+    function compressImageToDataUrl(file, maxWidth = 560, quality = 0.72) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          const img = new Image();
+          img.onload = () => {
+            const canvas = document.createElement('canvas');
+            let width = img.width;
+            let height = img.height;
+            if (width > maxWidth) {
+              height = Math.round((height * maxWidth) / width);
+              width = maxWidth;
+            }
+            canvas.width = width;
+            canvas.height = height;
+            const ctx = canvas.getContext('2d');
+            ctx.drawImage(img, 0, 0, width, height);
+            resolve(canvas.toDataURL('image/jpeg', quality));
+          };
+          img.onerror = reject;
+          img.src = e.target.result;
+        };
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    async function handleProductImageFileChange(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      try {
+        const compressedDataUrl = await compressImageToDataUrl(file);
+        appState.tempUploadedImageUrl = compressedDataUrl;
+        document.getElementById('prod-image-url').value = file.name;
+        showProductImagePreview(compressedDataUrl);
+      } catch (err) {
+        showToast('No se pudo procesar la imagen seleccionada.', 'error');
+      }
+    }
+
+    function handleProductImageUrlInput(val) {
+      const trimmed = val.trim();
+      if (trimmed && !appState.tempUploadedImageUrl) {
+        showProductImagePreview(trimmed);
+      } else if (!trimmed) {
+        clearProductImagePreview();
+      }
+    }
+
+    function showProductImagePreview(src) {
+      const wrap = document.getElementById('prod-image-preview-wrap');
+      const img = document.getElementById('prod-image-preview');
+      img.src = src;
+      wrap.classList.remove('hidden');
+    }
+
+    function clearProductImagePreview() {
+      appState.tempUploadedImageUrl = '';
+      document.getElementById('prod-image-file').value = '';
+      document.getElementById('prod-image-url').value = '';
+      document.getElementById('prod-image-preview-wrap').classList.add('hidden');
+    }
+
+    async function handleSaveProduct(event) {
+      event.preventDefault();
+      const editId = document.getElementById('edit-product-id').value;
+      const name = document.getElementById('prod-name').value.trim();
+      const price = Number(document.getElementById('prod-price').value);
+      const category = document.getElementById('prod-category').value;
+      const badge = document.getElementById('prod-badge').value.trim();
+      const description = document.getElementById('prod-desc').value.trim();
+      const urlInput = document.getElementById('prod-image-url').value.trim();
+
+      const finalImageUrl = appState.tempUploadedImageUrl || urlInput;
+
+      if (editId) {
+        const existing = appState.products.find((p) => p.id === editId);
+        const updatedProduct = {
+          ...(existing || {}),
+          id: editId,
+          name,
+          price,
+          category,
+          badge,
+          description,
+          imageUrl: finalImageUrl
+        };
+
+        if (currentUser && db) {
+          try {
+            await setDoc(doc(db, 'artifacts', appId, 'public', 'data', 'products', editId), updatedProduct, { merge: true });
+          } catch (err) {
+            console.error('Error actualizando producto:', err);
+            showToast('No se pudo guardar el producto en la nube.', 'error');
+            return;
+          }
+        } else if (existing) {
+          Object.assign(existing, updatedProduct);
+          renderStoreProducts();
+          updateAdminDashboard();
+        }
+        showToast(`Producto "${name}" actualizado y guardado.`, 'success');
+      } else {
+        const defaultSvg =
+          category === 'camisetas' ? 'jersey-home' : category === 'shorts' ? 'short-navy' : 'jacket';
+        const newProdId = 'prod-' + Date.now();
+        const newProduct = {
+          id: newProdId,
+          name,
+          category,
+          price,
+          badge: badge || 'Nuevo',
+          description,
+          svgType: defaultSvg,
+          imageUrl: finalImageUrl,
+          createdAt: Date.now()
+        };
+
+        if (currentUser && db) {
+          try {
+            await setDoc(doc(db, 'artifacts', appId, 'public', 'data', 'products', newProdId), newProduct);
+          } catch (err) {
+            console.error('Error creando producto:', err);
+            showToast('No se pudo publicar el producto en la nube.', 'error');
+            return;
+          }
+        } else {
+          appState.products.push(newProduct);
+          renderStoreProducts();
+          updateAdminDashboard();
+        }
+        showToast(`Producto "${name}" publicado y guardado en la tienda.`, 'success');
+      }
+
+      resetProductForm();
+    }
+
+    function editProductInAdmin(productId) {
+      const product = appState.products.find((p) => p.id === productId);
+      if (!product) return;
+
+      document.getElementById('edit-product-id').value = product.id;
+      document.getElementById('prod-name').value = product.name;
+      document.getElementById('prod-price').value = product.price;
+      document.getElementById('prod-category').value = product.category;
+      document.getElementById('prod-badge').value = product.badge || '';
+      document.getElementById('prod-desc').value = product.description;
+      document.getElementById('prod-image-file').value = '';
+
+      if (product.imageUrl && product.imageUrl.startsWith('data:image')) {
+        appState.tempUploadedImageUrl = product.imageUrl;
+        document.getElementById('prod-image-url').value = 'Imagen cargada';
+        showProductImagePreview(product.imageUrl);
+      } else {
+        appState.tempUploadedImageUrl = '';
+        document.getElementById('prod-image-url').value = product.imageUrl || '';
+        if (product.imageUrl) {
+          showProductImagePreview(product.imageUrl);
+        } else {
+          document.getElementById('prod-image-preview-wrap').classList.add('hidden');
+        }
+      }
+
+      document.getElementById('product-form-title').textContent = 'Editando Producto';
+      document.getElementById('product-submit-btn').textContent = 'Guardar Cambios del Producto';
+      document.getElementById('cancel-edit-product-btn').classList.remove('hidden');
+      document.getElementById('admin-product-form').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    function resetProductForm() {
+      document.getElementById('admin-product-form').reset();
+      document.getElementById('edit-product-id').value = '';
+      clearProductImagePreview();
+      document.getElementById('product-form-title').textContent = 'Agregar Nuevo Producto';
+      document.getElementById('product-submit-btn').textContent = '+ Publicar en la Tienda';
+      document.getElementById('cancel-edit-product-btn').classList.add('hidden');
+    }
+
+    async function deleteProductFromAdmin(productId) {
+      const idx = appState.products.findIndex((p) => p.id === productId);
+      if (idx === -1) return;
+      const removed = appState.products[idx];
+
+      if (currentUser && db) {
+        try {
+          await deleteDoc(doc(db, 'artifacts', appId, 'public', 'data', 'products', productId));
+        } catch (err) {
+          console.error('Error eliminando producto:', err);
+          showToast('No se pudo eliminar el producto.', 'error');
+          return;
+        }
+      } else {
+        appState.products.splice(idx, 1);
+        renderStoreProducts();
+        updateAdminDashboard();
+      }
+
+      if (document.getElementById('edit-product-id').value === productId) {
+        resetProductForm();
+      }
+      showToast(`Producto "${removed.name}" eliminado del catálogo.`, 'info');
+    }
+
+    function renderAdminProductsList() {
+      const listEl = document.getElementById('admin-products-list');
+      if (!listEl) return;
+
+      if (appState.products.length === 0) {
+        listEl.innerHTML = `<p class="text-xs text-slate-400 text-center py-6">No hay productos cargados.</p>`;
+        return;
+      }
+
+      listEl.innerHTML = appState.products
+        .map((p) => {
+          const thumb = p.imageUrl
+            ? `<img src="${p.imageUrl}" alt="${p.name}" class="w-12 h-12 rounded-xl object-cover bg-white border border-slate-700 flex-shrink-0" />`
+            : `<div class="w-12 h-12 rounded-xl bg-slate-800 border border-slate-700 flex items-center justify-center text-[10px] font-bold text-slate-400 flex-shrink-0">SIN FOTO</div>`;
+
+          return `
+            <div class="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3 min-w-0">
+                ${thumb}
+                <div class="min-w-0">
+                  <span class="font-bold text-white text-sm block truncate">${p.name}</span>
+                  <span class="text-xs text-amber-300 font-bold">${formatCurrency(p.price)}</span>
+                  <span class="text-[11px] text-slate-400 uppercase ml-2">• ${p.category}</span>
+                </div>
+              </div>
+              <div class="flex items-center gap-2 flex-shrink-0">
+                <button
+                  type="button"
+                  onclick="editProductInAdmin('${p.id}')"
+                  class="px-3 py-1.5 rounded-xl bg-juven-blue hover:bg-blue-600 text-white text-xs font-bold transition"
+                >
+                  Editar
+                </button>
+                <button
+                  type="button"
+                  onclick="deleteProductFromAdmin('${p.id}')"
+                  class="px-2.5 py-1.5 rounded-xl bg-slate-800 hover:bg-red-600 text-slate-300 hover:text-white text-xs font-bold transition"
+                  title="Eliminar producto"
+                >
+                  ✕
+                </button>
+              </div>
+            </div>
+          `;
+        })
+        .join('');
+    }
+
+    // --- Edición de Textos Generales, Cuotas y Banco ---
+    function populateSiteConfigForm() {
+      const cfg = appState.siteConfig;
+      document.getElementById('cfg-hero-title').value = cfg.heroTitle;
+      document.getElementById('cfg-hero-desc').value = cfg.heroDesc;
+      document.getElementById('cfg-secretaria').value = cfg.secretariaInfo;
+      document.getElementById('cfg-alias').value = cfg.bankAlias;
+      document.getElementById('cfg-cbu').value = cfg.bankCbu;
+      document.getElementById('cfg-holder').value = cfg.bankHolder;
+      document.getElementById('cfg-bank').value = cfg.bankName;
+      document.getElementById('cfg-price-cadete').value = cfg.prices.cadete;
+      document.getElementById('cfg-price-activo').value = cfg.prices.activo;
+      document.getElementById('cfg-price-familiar').value = cfg.prices.familiar;
+    }
+
+    async function handleSaveSiteConfig(event) {
+      event.preventDefault();
+      const updatedCfg = {
+        heroTitle: document.getElementById('cfg-hero-title').value.trim(),
+        heroDesc: document.getElementById('cfg-hero-desc').value.trim(),
+        secretariaInfo: document.getElementById('cfg-secretaria').value.trim(),
+        bankAlias: document.getElementById('cfg-alias').value.trim(),
+        bankCbu: document.getElementById('cfg-cbu').value.trim(),
+        bankHolder: document.getElementById('cfg-holder').value.trim(),
+        bankName: document.getElementById('cfg-bank').value.trim(),
+        prices: {
+          cadete: Number(document.getElementById('cfg-price-cadete').value),
+          activo: Number(document.getElementById('cfg-price-activo').value),
+          familiar: Number(document.getElementById('cfg-price-familiar').value)
+        }
+      };
+
+      if (currentUser && db) {
+        try {
+          await setDoc(doc(db, 'artifacts', appId, 'public', 'data', 'config', 'main'), updatedCfg, { merge: true });
+        } catch (err) {
+          console.error('Error guardando configuración:', err);
+          showToast('No se pudieron guardar los cambios en la nube.', 'error');
+          return;
+        }
+      } else {
+        appState.siteConfig = updatedCfg;
+        applySiteConfigToDOM();
+      }
+
+      showToast('¡Cambios guardados permanentemente en toda la página!', 'success');
+    }
+
+    function applySiteConfigToDOM() {
+      const cfg = appState.siteConfig;
+      document.getElementById('hero-title-text').textContent = cfg.heroTitle;
+      document.getElementById('hero-desc-text').textContent = cfg.heroDesc;
+      document.getElementById('secretaria-info-display').textContent = cfg.secretariaInfo;
+      document.getElementById('bank-alias').textContent = cfg.bankAlias;
+      document.getElementById('bank-cbu').textContent = cfg.bankCbu;
+      document.getElementById('bank-holder-display').textContent = cfg.bankHolder;
+      document.getElementById('bank-name-display').textContent = cfg.bankName;
+
+      document.getElementById('price-display-cadete').textContent = formatCurrency(cfg.prices.cadete);
+      document.getElementById('price-display-activo').textContent = formatCurrency(cfg.prices.activo);
+      document.getElementById('price-display-familiar').textContent = formatCurrency(cfg.prices.familiar);
+
+      const select = document.getElementById('reg-plan');
+      select.innerHTML = `
+        <option value="Socio Activo|${cfg.prices.activo}" selected>Socio Activo (${formatCurrency(cfg.prices.activo)} / mes)</option>
+        <option value="Cadete / Infantil|${cfg.prices.cadete}">Cadete / Infantil (${formatCurrency(cfg.prices.cadete)} / mes)</option>
+        <option value="Grupo Familiar|${cfg.prices.familiar}">Grupo Familiar (${formatCurrency(cfg.prices.familiar)} / mes)</option>
+      `;
+    }
+
+    function renderAdminTable() {
+      const tbody = document.getElementById('admin-members-tbody');
+      if (!tbody) return;
+      const searchQuery = (document.getElementById('admin-search')?.value || '').toLowerCase().trim();
+
+      const filtered = appState.members.filter((m) => {
+        const matchesTab =
+          appState.adminFilter === 'all' || m.status === appState.adminFilter;
+        const matchesSearch =
+          (m.name || '').toLowerCase().includes(searchQuery) ||
+          (m.dni || '').includes(searchQuery) ||
+          (m.transferRef || '').toLowerCase().includes(searchQuery);
+        return matchesTab && matchesSearch;
+      });
+
+      if (filtered.length === 0) {
+        tbody.innerHTML = `
+          <tr>
+            <td colspan="6" class="py-8 text-center text-slate-400 text-xs">
+              No hay registros que coincidan con el filtro seleccionado.
+            </td>
+          </tr>
+        `;
+        return;
+      }
+
+      tbody.innerHTML = filtered
+        .map((m) => {
+          const isPending = m.status === 'pending';
+          return `
+            <tr class="hover:bg-slate-800/40 transition">
+              <td class="py-3.5 px-3">
+                <div class="font-bold text-white">${m.name}</div>
+                <div class="text-xs text-slate-400">${m.phone} • ${m.date}</div>
+              </td>
+              <td class="py-3.5 px-3 font-mono text-xs text-slate-200">${m.dni}</td>
+              <td class="py-3.5 px-3">
+                <span class="block font-semibold text-white text-xs">${m.plan}</span>
+                <span class="font-bold text-amber-300 text-xs">${formatCurrency(m.amount)}</span>
+              </td>
+              <td class="py-3.5 px-3">
+                <span class="font-mono text-xs font-bold text-blue-300 block">${m.transferRef}</span>
+                <span class="text-[11px] text-slate-400">${m.sender}</span>
+              </td>
+              <td class="py-3.5 px-3">
+                ${
+                  isPending
+                    ? `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-500/20 text-amber-300 border border-amber-500/40">● Pendiente Pago</span>`
+                    : `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">✓ Activo (N° ${m.memberNumber})</span>`
+                }
+              </td>
+              <td class="py-3.5 px-3 text-right space-x-2 whitespace-nowrap">
+                ${
+                  isPending
+                    ? `<button type="button" onclick="approveMemberPayment('${m.id}')" class="px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition shadow">
+                        Corroborar Pago y Dar Alta
+                      </button>`
+                    : `<button type="button" onclick="openMemberCardModal('${m.dni}')" class="px-3 py-1.5 rounded-xl bg-juven-blue hover:bg-blue-600 text-white text-xs font-bold transition">
+                        Ver Carnet
+                      </button>`
+                }
+                <button type="button" onclick="removeMemberRecord('${m.id}')" class="px-2.5 py-1.5 rounded-xl bg-slate-800 hover:bg-red-600 text-slate-200 hover:text-white text-xs font-bold transition" title="Eliminar registro">
+                  ✕
+                </button>
+              </td>
+            </tr>
+          `;
+        })
+        .join('');
+    }
+
+    // Exponer funciones al ámbito global para eventos HTML
+    Object.assign(window, {
+      copyText,
+      toggleMobileMenu,
+      selectPlanByKey,
+      syncPlanFromSelect,
+      handleMemberRegistration,
+      quickCheckDni,
+      checkMemberStatus,
+      openMemberCardModal,
+      closeCardModal,
+      filterStore,
+      toggleAdminPanel,
+      togglePasswordVisibility,
+      handleAdminLogin,
+      handleAdminLogout,
+      switchAdminSection,
+      setAdminFilter,
+      approveMemberPayment,
+      removeMemberRecord,
+      handleProductImageFileChange,
+      handleProductImageUrlInput,
+      clearProductImagePreview,
+      handleSaveProduct,
+      editProductInAdmin,
+      resetProductForm,
+      deleteProductFromAdmin,
+      handleSaveSiteConfig
+    });
+
+    // Inicializar interfaz y base de datos en tiempo real al cargar
+    window.addEventListener('DOMContentLoaded', () => {
+      renderStoreProducts('todos');
+      updateAdminDashboard();
+      initCloudDatabase();
+    });
+  </script>
+</body>
+</html>
